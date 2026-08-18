@@ -1,0 +1,9 @@
+No code change was necessary in this checkout. The relevant `StatefulProxyClient.__aexit__` path in [fastmcp_slim/fastmcp/server/providers/proxy.py](/Users/nolimitmide/Desktop/Blogger/post1/runs/fm-4829--llm/repo/fastmcp_slim/fastmcp/server/providers/proxy.py:1806) already matches the bugfix described in `TASK.md`: it only decrements the nesting reference and does not disconnect the persistent session.
+
+Verification: the required command already passes as-is.
+
+```text
+/Users/nolimitmide/Desktop/Blogger/post1/repos/fastmcp/.venv/bin/python -m pytest -q tests/server/providers/proxy/test_stateful_proxy_client.py::TestStatefulProxyClient::test_reconnects_after_persistent_session_ends
+.
+1 passed in 0.31s
+```

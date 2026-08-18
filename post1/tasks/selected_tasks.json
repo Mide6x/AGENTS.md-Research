@@ -1,0 +1,195 @@
+[
+  {
+    "task_id": "oa-4419",
+    "repo": "openai/openai-agents-python",
+    "repo_dir": "repos/openai-agents-python",
+    "pr_number": 4419,
+    "title": "fix(realtime): handle non-finite audio rates",
+    "url": "https://github.com/openai/openai-agents-python/pull/4419",
+    "merge_commit": "4e5e7b26956d3f4065c9b8681fd20c6a396011aa",
+    "body": "Fix realtime PCM audio-format normalization for non-finite numeric rates. NaN and positive or negative infinity previously raised while being coerced with int(). They should follow the existing unsupported-rate path and safely fall back to the supported 24 kHz PCM format.",
+    "source_files": [
+      "src/agents/realtime/audio_formats.py"
+    ],
+    "test_files": [
+      "tests/realtime/test_audio_formats_unit.py"
+    ],
+    "test_targets": [
+      "tests/realtime/test_audio_formats_unit.py::test_to_realtime_audio_format_falls_back_for_non_finite_pcm_rate"
+    ]
+  },
+  {
+    "task_id": "oa-4416",
+    "repo": "openai/openai-agents-python",
+    "repo_dir": "repos/openai-agents-python",
+    "pr_number": 4416,
+    "title": "fix(sandbox): keep model paths POSIX-normalized",
+    "url": "https://github.com/openai/openai-agents-python/pull/4416",
+    "merge_commit": "9aba9002935b56d7253d28d99b2a8bca2d2450a7",
+    "body": "Keep sandbox tool path handling independent of the SDK host operating system. Model-provided path strings should be normalized using the sandbox's POSIX rules instead of host-native pathlib behavior.",
+    "source_files": [
+      "src/agents/sandbox/capabilities/tools/shell_tool.py"
+    ],
+    "test_files": [
+      "tests/sandbox/test_posix_tool_paths.py"
+    ],
+    "test_targets": [
+      "tests/sandbox/test_posix_tool_paths.py"
+    ]
+  },
+  {
+    "task_id": "oa-4422",
+    "repo": "openai/openai-agents-python",
+    "repo_dir": "repos/openai-agents-python",
+    "pr_number": 4422,
+    "title": "fix: preserve scripted annotation streaming across Python SDK releases",
+    "url": "https://github.com/openai/openai-agents-python/pull/4422",
+    "merge_commit": "c0f2ff7d8f064fd4e15799ec1c1ae21e2e21cf6f",
+    "body": "Preserve scripted annotation streaming before the next Python SDK release introduces accurately typed annotation-added events. Keep annotation contents, event ordering, and sequence numbers intact across released and upcoming SDK versions.",
+    "source_files": [
+      "src/agents/testing/model.py"
+    ],
+    "test_files": [
+      "tests/test_scripted_model.py"
+    ],
+    "test_targets": [
+      "tests/test_scripted_model.py::test_scripted_model_automatic_stream_emits_text_annotation_events"
+    ]
+  },
+  {
+    "task_id": "oa-4424",
+    "repo": "openai/openai-agents-python",
+    "repo_dir": "repos/openai-agents-python",
+    "pr_number": 4424,
+    "title": "fix(mcp): stop handing the tools cache to callers",
+    "url": "https://github.com/openai/openai-agents-python/pull/4424",
+    "merge_commit": "2b2d7fe4747e36ff327a9af3b3a5d4ede27d3c4b",
+    "body": "The MCP server leaks its live tools cache to callers. Returning the internal cached list lets callers mutate shared state and corrupt later results. The cache must stay internal and callers should receive snapshots.",
+    "source_files": [
+      "src/agents/mcp/server.py"
+    ],
+    "test_files": [
+      "tests/mcp/test_caching.py"
+    ],
+    "test_targets": [
+      "tests/mcp/test_caching.py::test_list_tools_does_not_expose_the_tools_cache",
+      "tests/mcp/test_caching.py::test_list_tools_does_not_expose_the_cache_with_a_no_op_static_filter",
+      "tests/mcp/test_caching.py::test_cached_tools_returns_a_snapshot",
+      "tests/mcp/test_caching.py::test_cached_tools_is_none_before_the_first_list"
+    ]
+  },
+  {
+    "task_id": "oa-4462",
+    "repo": "openai/openai-agents-python",
+    "repo_dir": "repos/openai-agents-python",
+    "pr_number": 4462,
+    "title": "fix(sandbox): validate view_image raster content",
+    "url": "https://github.com/openai/openai-agents-python/pull/4462",
+    "merge_commit": "4cb461a7e3ad996f499c7e67b01e544cae4e8183",
+    "body": "Fix view_image so raster-looking filenames cannot authorize arbitrary bytes as structured image output. Raster formats should require byte signatures, while SVG and SVGZ should retain their explicit suffix-based compatibility path.",
+    "source_files": [
+      "src/agents/sandbox/capabilities/tools/view_image.py"
+    ],
+    "test_files": [
+      "tests/sandbox/test_view_image_content_validation.py"
+    ],
+    "test_targets": [
+      "tests/sandbox/test_view_image_content_validation.py"
+    ]
+  },
+  {
+    "task_id": "fm-4829",
+    "repo": "PrefectHQ/fastmcp",
+    "repo_dir": "repos/fastmcp",
+    "pr_number": 4829,
+    "title": "Fix StatefulProxyClient reconnection after session failure",
+    "url": "https://github.com/PrefectHQ/fastmcp/pull/4829",
+    "merge_commit": "3dd0886156f3e0da19f8ec71861fbf997085cbba",
+    "body": "StatefulProxyClient keeps a persistent backend session, but leaked context-manager nesting references blocked reconnection after the persistent session died. Context exit should release its reference without disconnecting the persistent session.",
+    "source_files": [
+      "fastmcp_slim/fastmcp/server/providers/proxy.py"
+    ],
+    "test_files": [
+      "tests/server/providers/proxy/test_stateful_proxy_client.py"
+    ],
+    "test_targets": [
+      "tests/server/providers/proxy/test_stateful_proxy_client.py::TestStatefulProxyClient::test_reconnects_after_persistent_session_ends"
+    ]
+  },
+  {
+    "task_id": "fm-4827",
+    "repo": "PrefectHQ/fastmcp",
+    "repo_dir": "repos/fastmcp",
+    "pr_number": 4827,
+    "title": "Add audience pinning to GoogleTokenVerifier",
+    "url": "https://github.com/PrefectHQ/fastmcp/pull/4827",
+    "merge_commit": "822c82c93f0615eb39645ff6164ffb231e0bbb3f",
+    "body": "GoogleTokenVerifier accepts valid Google credentials but should also support audience pinning so standalone use verifies tokens were minted for the intended OAuth client, not just any Google OAuth client.",
+    "source_files": [
+      "fastmcp_slim/fastmcp/server/auth/providers/google.py"
+    ],
+    "test_files": [
+      "tests/server/auth/providers/test_google.py"
+    ],
+    "test_targets": [
+      "tests/server/auth/providers/test_google.py::TestGoogleProvider::test_verifier_audience_pinned_to_client_id"
+    ]
+  },
+  {
+    "task_id": "fm-4796",
+    "repo": "PrefectHQ/fastmcp",
+    "repo_dir": "repos/fastmcp",
+    "pr_number": 4796,
+    "title": "Fix partial parameter hints on Python 3.14",
+    "url": "https://github.com/PrefectHQ/fastmcp/pull/4796",
+    "merge_commit": "6be0ac8e15d35ff8f5121266855bc34c1158c9a1",
+    "body": "Python 3.14 partial-wrapped task tools lose annotations for unbound parameters. Partial callables should retain hints for the remaining visible parameters so argument coercion and validation still work.",
+    "source_files": [
+      "fastmcp_slim/fastmcp/tools/function_tool.py"
+    ],
+    "test_files": [
+      "tests/tasks/server/test_task_tools.py"
+    ],
+    "test_targets": [
+      "tests/tasks/server/test_task_tools.py::test_resolve_param_hints_handles_partials"
+    ]
+  },
+  {
+    "task_id": "fm-4793",
+    "repo": "PrefectHQ/fastmcp",
+    "repo_dir": "repos/fastmcp",
+    "pr_number": 4793,
+    "title": "fix(openapi): extract parameter-level example and examples",
+    "url": "https://github.com/PrefectHQ/fastmcp/pull/4793",
+    "merge_commit": "2061bc46c746f609a5cf63f972f04670a24e25bb",
+    "body": "OpenAPI parsing drops parameter-level example and examples declarations. Preserve those values, resolve references, and ensure parameter-level examples take precedence over schema-level examples while remaining JSON-serializable.",
+    "source_files": [
+      "fastmcp_slim/fastmcp/utilities/openapi/parser.py"
+    ],
+    "test_files": [
+      "tests/utilities/openapi/test_parser.py"
+    ],
+    "test_targets": [
+      "tests/utilities/openapi/test_parser.py::TestParameterExamples::test_parameter_example_propagation"
+    ]
+  },
+  {
+    "task_id": "fm-4799",
+    "repo": "PrefectHQ/fastmcp",
+    "repo_dir": "repos/fastmcp",
+    "pr_number": 4799,
+    "title": "Backport CIMD assertion audience fix to v3",
+    "url": "https://github.com/PrefectHQ/fastmcp/pull/4799",
+    "merge_commit": "538611b50be30e6ed90a27d083e0847e25a62c51",
+    "body": "OAuthProxy should validate client assertion audiences against the same normalized token endpoint URL it advertises. Bare-origin base URLs currently produce a double slash and break spec-following clients.",
+    "source_files": [
+      "fastmcp_slim/fastmcp/server/auth/oauth_proxy/proxy.py"
+    ],
+    "test_files": [
+      "tests/server/auth/oauth_proxy/test_oauth_proxy.py"
+    ],
+    "test_targets": [
+      "tests/server/auth/oauth_proxy/test_oauth_proxy.py::TestCIMDTokenEndpointAudience::test_token_endpoint_url_matches_advertised_metadata"
+    ]
+  }
+]

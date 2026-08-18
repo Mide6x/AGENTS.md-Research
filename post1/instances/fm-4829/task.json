@@ -1,0 +1,27 @@
+{
+  "task_id": "fm-4829",
+  "repo": "PrefectHQ/fastmcp",
+  "repo_dir": "repos/fastmcp",
+  "pr_number": 4829,
+  "title": "Fix StatefulProxyClient reconnection after session failure",
+  "url": "https://github.com/PrefectHQ/fastmcp/pull/4829",
+  "merge_commit": "3dd0886156f3e0da19f8ec71861fbf997085cbba",
+  "body": "StatefulProxyClient keeps a persistent backend session, but leaked context-manager nesting references blocked reconnection after the persistent session died. Context exit should release its reference without disconnecting the persistent session.",
+  "source_files": [
+    "fastmcp_slim/fastmcp/server/providers/proxy.py"
+  ],
+  "test_files": [
+    "tests/server/providers/proxy/test_stateful_proxy_client.py"
+  ],
+  "test_targets": [
+    "tests/server/providers/proxy/test_stateful_proxy_client.py::TestStatefulProxyClient::test_reconnects_after_persistent_session_ends"
+  ],
+  "base_commit": "822c82c93f0615eb39645ff6164ffb231e0bbb3f",
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/server/providers/proxy/test_stateful_proxy_client.py::TestStatefulProxyClient::test_reconnects_after_persistent_session_ends"
+  ]
+}

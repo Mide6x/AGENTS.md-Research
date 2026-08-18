@@ -1,0 +1,7 @@
+Fixed the StatefulProxyClient context exit to release its nesting reference without stopping the persistent session.
+
+Verified with the required command:
+
+```text
+1 passed in 0.30s
+```

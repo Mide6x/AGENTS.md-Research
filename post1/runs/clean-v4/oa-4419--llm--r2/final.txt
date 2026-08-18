@@ -1,0 +1,8 @@
+Implemented the non-finite PCM-rate fallback in [audio_formats.py](/Users/nolimitmide/Desktop/Blogger/post1/runs/clean-v4/oa-4419--llm--r2/repo/src/agents/realtime/audio_formats.py:4).
+
+NaN and ±∞ now skip integer coercion and use the existing 24 kHz fallback.
+
+Verified:
+
+- Exact requested test: 3 passed
+- Full `test_audio_formats_unit.py`: 16 passed

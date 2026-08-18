@@ -1,0 +1,21 @@
+# Exclude draft article text
+post1/posts1.txt
+
+# Full source repo checkouts — too large to track
+post1/repos/
+post1/instances/**/repo/
+post1/runs/**/repo/
+post1/runs/smoke-oa-4419-none/
+post1/generated_contexts/**/*--generator-source/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# OS
+.DS_Store

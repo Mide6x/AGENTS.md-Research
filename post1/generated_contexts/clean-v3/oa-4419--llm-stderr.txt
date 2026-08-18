@@ -1,0 +1,1816 @@
+Reading additional input from stdin...
+2026-08-16T19:12:02.784178Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+2026-08-16T19:12:02.810619Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+OpenAI Codex v0.147.0
+--------
+workdir: /Users/nolimitmide/Desktop/Blogger/post1/generated_contexts/clean-v3/oa-4419--generator-source
+model: gpt-5.6-terra
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: medium
+reasoning summaries: none
+session id: 01a00bfc-f6fa-7e63-9109-c6666a7d187f
+--------
+user
+Do not modify any files. Read this repository and write a concise AGENTS.md for future coding agents. Include only repo-specific navigation, targeted testing guidance, and implementation constraints. Do not include review, release, PR, or contributor-process instructions. Output markdown only.
+2026-08-16T19:12:23.779886Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-08-16T19:12:23.795830Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-08-16T19:12:32.043502Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+codex
+I’ll inspect the repository’s structure, existing agent guidance, and test configuration, then draft a repository-specific `AGENTS.md` without writing it to disk.
+exec
+/bin/zsh -lc "pwd && rg --files -g 'AGENTS.md' -g 'pyproject.toml' -g 'Makefile' -g 'README*' -g 'CONTRIBUTING*' -g 'tox.ini' -g 'pytest.ini' -g 'package.json' -g 'uv.lock' -g 'poetry.lock' -g 'setup.cfg' -g 'setup.py' -g 'docs/**' | sed -n '1,240p'" in /Users/nolimitmide/Desktop/Blogger/post1/generated_contexts/clean-v3/oa-4419--generator-source
+ succeeded in 0ms:
+/Users/nolimitmide/Desktop/Blogger/post1/generated_contexts/clean-v3/oa-4419--generator-source
+README.md
+Makefile
+pyproject.toml
+uv.lock
+docs/multi_agent.md
+docs/tools.md
+docs/stylesheets/extra.css
+docs/repl.md
+docs/assets/logo.svg
+integration_tests/README.md
+docs/assets/images/harness_with_compute.png
+docs/assets/images/orchestration.png
+docs/assets/images/favicon-platform.svg
+docs/assets/images/graph.png
+docs/assets/images/mcp-tracing.jpg
+docs/visualization.md
+docs/agents.md
+docs/human_in_the_loop.md
+tests/fixtures/run_state/README.md
+docs/ko/multi_agent.md
+docs/ko/tools.md
+docs/ko/repl.md
+docs/ko/visualization.md
+docs/ko/agents.md
+docs/ko/human_in_the_loop.md
+docs/ko/tracing.md
+docs/ko/sessions.md
+integration_tests/pytest.ini
+docs/ko/sandbox/guide.md
+docs/ko/sandbox/memory.md
+docs/ko/sandbox/clients.md
+examples/sandbox/tutorials/data/dataroom/setup.py
+docs/ko/voice/tracing.md
+docs/ko/voice/quickstart.md
+docs/ko/voice/pipeline.md
+docs/ko/index.md
+docs/ko/results.md
+examples/sandbox/tutorials/repo_code_review/README.md
+src/agents/realtime/README.md
+docs/ko/sessions/advanced_sqlite_session.md
+docs/ko/sessions/encrypted_session.md
+docs/ko/sessions/index.md
+docs/ko/sessions/sqlalchemy_session.md
+docs/ko/sandbox_agents.md
+docs/ko/release.md
+examples/sandbox/tutorials/dataroom_metric_extract/README.md
+docs/ko/realtime/guide.md
+docs/ko/realtime/transport.md
+docs/ko/realtime/quickstart.md
+docs/ko/config.md
+docs/ko/running_agents.md
+docs/ko/streaming.md
+examples/sandbox/tutorials/dataroom_qa/README.md
+examples/sandbox/tutorials/sandbox_resume/README.md
+docs/ko/models/index.md
+docs/ko/models/litellm.md
+docs/ko/handoffs.md
+docs/ko/quickstart.md
+docs/ko/usage.md
+docs/ko/context.md
+docs/ko/mcp.md
+docs/ko/guardrails.md
+docs/ko/examples.md
+docs/tracing.md
+docs/scripts/translate_docs.py
+docs/scripts/generate_ref_files.py
+docs/sandbox/guide.md
+docs/sandbox/memory.md
+docs/sandbox/clients.md
+examples/sandbox/tutorials/vision_website_clone/README.md
+examples/sandbox/README.md
+docs/voice/tracing.md
+docs/voice/quickstart.md
+docs/voice/pipeline.md
+docs/index.md
+docs/results.md
+docs/sessions/advanced_sqlite_session.md
+docs/sessions/encrypted_session.md
+docs/sessions/index.md
+docs/sessions/sqlalchemy_session.md
+docs/zh/multi_agent.md
+docs/zh/tools.md
+docs/zh/repl.md
+docs/zh/visualization.md
+docs/zh/agents.md
+docs/zh/human_in_the_loop.md
+docs/zh/tracing.md
+docs/zh/sessions.md
+docs/zh/sandbox/guide.md
+docs/zh/sandbox/memory.md
+docs/zh/sandbox/clients.md
+examples/sandbox/extensions/daytona/usaspending_text2sql/README.md
+examples/sandbox/extensions/README.md
+docs/zh/voice/tracing.md
+docs/zh/voice/quickstart.md
+docs/zh/voice/pipeline.md
+docs/zh/index.md
+docs/zh/results.md
+docs/zh/sessions/advanced_sqlite_session.md
+docs/zh/sessions/encrypted_session.md
+docs/zh/sessions/index.md
+docs/zh/sessions/sqlalchemy_session.md
+docs/zh/sandbox_agents.md
+docs/zh/release.md
+examples/sandbox/extensions/temporal/README.md
+docs/zh/realtime/guide.md
+docs/zh/realtime/transport.md
+docs/zh/realtime/quickstart.md
+docs/zh/config.md
+docs/zh/running_agents.md
+docs/zh/streaming.md
+docs/zh/models/index.md
+docs/zh/models/litellm.md
+docs/zh/handoffs.md
+docs/zh/quickstart.md
+docs/zh/usage.md
+docs/zh/context.md
+docs/zh/mcp.md
+docs/zh/guardrails.md
+docs/zh/examples.md
+docs/sandbox_agents.md
+docs/release.md
+docs/realtime/guide.md
+docs/realtime/transport.md
+docs/realtime/quickstart.md
+docs/config.md
+docs/llms-full.txt
+docs/running_agents.md
+docs/streaming.md
+docs/models/index.md
+docs/models/litellm.md
+docs/handoffs.md
+docs/quickstart.md
+docs/ja/multi_agent.md
+docs/ja/tools.md
+docs/ja/repl.md
+docs/ja/visualization.md
+docs/ja/agents.md
+docs/ja/human_in_the_loop.md
+docs/ja/tracing.md
+docs/ja/sessions.md
+docs/ja/sandbox/guide.md
+docs/ja/sandbox/memory.md
+docs/ja/sandbox/clients.md
+src/agents/tracing/setup.py
+docs/ja/voice/tracing.md
+docs/ja/voice/quickstart.md
+docs/ja/voice/pipeline.md
+docs/ja/index.md
+docs/ja/results.md
+tests/README.md
+docs/ja/context.md
+docs/ja/mcp.md
+docs/ja/guardrails.md
+docs/ja/examples.md
+docs/usage.md
+docs/context.md
+docs/mcp.md
+docs/guardrails.md
+examples/sandbox/healthcare_support/README.md
+docs/ja/sessions/advanced_sqlite_session.md
+docs/ja/sessions/encrypted_session.md
+docs/ja/sessions/index.md
+docs/ja/sessions/sqlalchemy_session.md
+docs/ja/sandbox_agents.md
+docs/ja/release.md
+docs/ja/realtime/guide.md
+docs/ja/realtime/transport.md
+docs/ja/realtime/quickstart.md
+docs/ja/config.md
+docs/ja/running_agents.md
+docs/ja/streaming.md
+docs/ref/retry.md
+docs/ref/strict_schema.md
+docs/ja/models/index.md
+docs/ja/models/litellm.md
+docs/ja/handoffs.md
+docs/ja/quickstart.md
+docs/ja/usage.md
+docs/ref/handoffs/history.md
+docs/ref/responses_websocket_session.md
+docs/ref/repl.md
+docs/ref/logger.md
+docs/ref/computer.md
+docs/ref/prompts.md
+docs/ref/tool_context.md
+docs/ref/function_schema.md
+docs/ref/model_settings.md
+docs/ref/run.md
+docs/ref/run_state.md
+docs/ref/tool_guardrails.md
+docs/ref/memory/openai_responses_compaction_session.md
+docs/ref/memory/util.md
+docs/ref/memory/session.md
+docs/ref/memory/openai_conversations_session.md
+docs/ref/memory/sqlite_session.md
+docs/ref/memory/session_settings.md
+docs/ref/result.md
+docs/ref/sandbox.md
+docs/ref/agent_tool_input.md
+docs/ref/apply_diff.md
+docs/ref/agent_output.md
+examples/sandbox/docs/repo/README.md
+examples/model_providers/README.md
+docs/ref/tracing/span_data.md
+docs/ref/tracing/util.md
+docs/ref/tracing/logger.md
+docs/ref/tracing/spans.md
+docs/ref/tracing/create.md
+docs/ref/tracing/index.md
+docs/ref/tracing/provider.md
+docs/ref/tracing/config.md
+docs/ref/tracing/traces.md
+docs/ref/tracing/processors.md
+docs/ref/tracing/scope.md
+docs/ref/tracing/setup.md
+docs/ref/tracing/context.md
+docs/ref/tracing/model_tracing.md
+docs/ref/tracing/processor_interface.md
+docs/ref/exceptions.md
+docs/ref/lifecycle.md
+docs/ref/agent.md
+docs/examples.md
+docs/llms.txt
+docs/ref/sandbox/materialization.md
+docs/ref/voice/events.md
+docs/ref/voice/imports.md
+docs/ref/sandbox/session/events.md
+docs/ref/sandbox/session/snapshot_lifecycle.md
+docs/ref/sandbox/session/base_sandbox_session.md
+docs/ref/sandbox/session/sandbox_client.md
+docs/ref/sandbox/session/pty_types.md
+docs/ref/sandbox/session/sandbox_session.md
+docs/ref/sandbox/session/runtime_helpers.md
+docs/ref/sandbox/session/mount_lifecycle.md
+docs/ref/sandbox/session/manifest_application.md
+docs/ref/sandbox/session/archive_extraction.md
+docs/ref/sandbox/session/manifest_ops.md
+docs/ref/sandbox/session/dependencies.md
+docs/ref/sandbox/session/sandbox_session_state.md
+
+2026-08-16T19:12:47.165335Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+codex
+I’m using the repository-initialization guidance because this is specifically an `AGENTS.md` authoring request; I’ll apply it only to shape the draft, not to create files.
+exec
+/bin/zsh -lc "sed -n '1,260p' /Users/nolimitmide/.agents/skills/init/SKILL.md && printf '\\n--- ROOT ---\\n' && sed -n '1,240p' README.md && printf '\\n--- PYPROJECT ---\\n' && sed -n '1,280p' pyproject.toml && printf '\\n--- MAKEFILE ---\\n' && sed -n '1,260p' Makefile && printf '\\n--- TESTS README ---\\n' && sed -n '1,240p' tests/README.md" in /Users/nolimitmide/Desktop/Blogger/post1/generated_contexts/clean-v3/oa-4419--generator-source
+ succeeded in 0ms:
+---
+name: init
+description: "Use when the user asks to initialize a repo, create AGENTS.md, generate contributor guidelines, or set up agent-oriented documentation for a codebase."
+disable-model-invocation: true
+metadata:
+  version: 1.3.0
+---
+
+# AGENTS.md Generator
+
+Analyze a codebase and generate a concise, accurate `AGENTS.md` contributor guide.
+
+**Target:** the current working directory, unless user provided another folder as input.
+
+---
+
+## Gather Information
+
+Collect facts about the repository. **Only record what is actually found — never invent information.**
+
+These probes are independent — run them in parallel (e.g., dispatch subagents) when the tooling supports it.
+
+### Repository structure
+
+Map the repo structure (3 levels deep, excluding .git, node_modules, dist, build, __pycache__, .venv and other autogenerated folders). This is analysis input — the output AGENTS.md should describe non-obvious architecture, not list directories. Focus on the "big picture" that requires reading multiple files to understand.
+
+### Build & dev commands
+
+Extract actual command definitions from the project's build system: `package.json` scripts, `Makefile` targets, `pyproject.toml` scripts, `Cargo.toml` bins/workspace members, `go.mod` module path, `docker-compose.yml` services, etc.
+
+### Coding conventions
+
+Check for and record key settings of:
+
+- Linter configs
+- Formatter configs
+- Type checking (note strict mode if applicable)
+- Agent rules: `.cursorrules`, `.cursor/rules/`, `.github/copilot-instructions.md`
+- Pre-commit hooks
+
+If agent rules files exist, read and extract the important parts — focus on conventions that matter for code generation, not verbatim content.
+
+### Git history
+
+Review the last 20 commits to identify commit message conventions and patterns. If this fails (not a git repo or shallow clone), note the limitation and skip.
+
+### Existing documentation
+
+- If `README.md` exists, read it for context about the repo's purpose and setup.
+- If `AGENTS.md` already exists, read it — you'll be improving it rather than starting fresh.
+- If `CLAUDE.md` exists, read it for additional context.
+
+---
+
+## Generate AGENTS.md
+
+### Document requirements
+
+- Title: `# Repository Guidelines`
+- 200-400 words (exceed only if complexity genuinely demands it)
+- Direct, instructional tone
+- No repetition across sections
+
+### Sections to include (omit any that lack evidence)
+
+**## Project Structure & Module Organization**
+Architecture that requires reading multiple files to understand. Omit anything obvious from opening a single file.
+
+**## Build, Test, and Development Commands**
+Actual commands from the build system. Include how to run a single test.
+
+**## Coding Style & Naming Conventions**
+Enforced rules from linter/formatter configs. Include tool names.
+
+**## Testing Guidelines**
+Test framework, how to run tests, coverage requirements if any.
+
+**## Commit & Pull Request Guidelines**
+Commit conventions derived from actual git history. Note any PR templates.
+
+Add other sections only if facts strongly support them (e.g., Architecture Overview, Agent Instructions).
+
+### What to never include
+
+Do not include generic development practices such as:
+- "Write unit tests for all new utilities"
+- "Use meaningful variable names"
+
+Do not invent sections like "Common Development Tasks" or "Tips for Development" unless the repo's own documentation expressly contains them. Do not list every file — only document what is non-obvious.
+
+### New vs existing
+
+- **Existing AGENTS.md:** Fix inaccuracies, fill gaps, remove generic advice, ensure commands are current. Preserve correct, specific content. Present the diff and ask to confirm before overwriting.
+- **New AGENTS.md:** Write directly to the repository root. No confirmation needed.
+
+---
+
+## Validate
+
+Before finalizing, verify:
+
+- Every command mentioned actually exists in the build system
+- Every file path mentioned exists in the repo
+- No generic advice slipped in
+- No repeated information across sections
+- The document stays within the target word count
+- Agent rules are incorporated (woven into relevant sections, not dumped verbatim)
+
+---
+
+## Principles
+
+- **Never fabricate** — if a section has no evidence, omit it entirely
+- **Prefer commands over prose** — `npm test` over "run the test suite"
+- **Big picture only** — architecture that spans multiple files, skip the obvious
+- **Incorporate agent rules** — weave important parts of .cursorrules or copilot instructions into relevant sections
+- **Respect existing work** — in improvement mode, preserve correct specific content
+- **Conciseness is quality** — every sentence must earn its place
+
+--- ROOT ---
+# OpenAI Agents SDK [![PyPI](https://img.shields.io/pypi/v/openai-agents?label=pypi%20package)](https://pypi.org/project/openai-agents/)
+
+The OpenAI Agents SDK is a lightweight yet powerful framework for building multi-agent workflows. It is provider-agnostic, supporting the OpenAI Responses and Chat Completions APIs, as well as 100+ other LLMs.
+
+<img src="https://cdn.openai.com/API/docs/images/orchestration.png" alt="Image of the Agents Tracing UI" style="max-height: 803px;">
+
+> [!NOTE]
+> Looking for the JavaScript/TypeScript version? Check out [Agents SDK JS/TS](https://github.com/openai/openai-agents-js).
+
+### Core concepts:
+
+1. [**Agents**](https://openai.github.io/openai-agents-python/agents): LLMs configured with instructions, tools, guardrails, and handoffs
+1. [**Sandbox agents**](https://openai.github.io/openai-agents-python/sandbox_agents): Agents preconfigured to work with a container to perform work over long time horizons.
+1. [**Realtime agents**](https://openai.github.io/openai-agents-python/realtime/quickstart/): Build powerful voice agents with `gpt-realtime-2.1` and full agent features
+1. [**Voice agents**](https://openai.github.io/openai-agents-python/voice/quickstart/): Build voice pipelines that combine speech-to-text, an agent workflow, and text-to-speech
+1. **[Agents as tools](https://openai.github.io/openai-agents-python/tools/#agents-as-tools) / [Handoffs](https://openai.github.io/openai-agents-python/handoffs/)**: Delegating to other agents for specific tasks
+1. [**Tools**](https://openai.github.io/openai-agents-python/tools/): Various Tools let agents take actions (functions, MCP, hosted tools)
+1. [**Guardrails**](https://openai.github.io/openai-agents-python/guardrails/): Configurable safety checks for input and output validation
+1. [**Human in the loop**](https://openai.github.io/openai-agents-python/human_in_the_loop/): Built-in mechanisms for involving humans across agent runs
+1. [**Sessions**](https://openai.github.io/openai-agents-python/sessions/): Automatic conversation history management across agent runs
+1. [**Tracing**](https://openai.github.io/openai-agents-python/tracing/): Built-in tracking of agent runs, allowing you to view, debug and optimize your workflows
+
+Explore the [examples](https://github.com/openai/openai-agents-python/tree/main/examples) directory to see the SDK in action, and read our [documentation](https://openai.github.io/openai-agents-python/) for more details.
+
+## Get started
+
+To get started, set up your Python environment (Python 3.10 or newer required), and then install OpenAI Agents SDK package.
+
+### venv
+
+```bash
+python -m venv .venv
+source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+pip install openai-agents
+```
+
+For voice support, install with the optional `voice` group: `pip install 'openai-agents[voice]'`. For Redis session support, install with the optional `redis` group: `pip install 'openai-agents[redis]'`.
+
+### uv
+
+If you're familiar with [uv](https://docs.astral.sh/uv/), installing the package would be even easier:
+
+```bash
+uv init
+uv add openai-agents
+```
+
+For voice support, install with the optional `voice` group: `uv add 'openai-agents[voice]'`. For Redis session support, install with the optional `redis` group: `uv add 'openai-agents[redis]'`.
+
+## Run your first agents
+
+The SDK supports four primary ways to run agents. Set the `OPENAI_API_KEY` environment variable before running any of these examples.
+
+### Run a text agent
+
+Use a text `Agent` for workflows that do not need a persistent realtime connection or a sandbox workspace.
+
+```python
+from agents import Agent, Runner
+
+agent = Agent(name="Assistant", instructions="You are a helpful assistant")
+
+result = Runner.run_sync(agent, "Write a haiku about recursion in programming.")
+print(result.final_output)
+
+# Code within the code,
+# Functions calling themselves,
+# Infinite loop's dance.
+```
+
+(_For Jupyter notebook users, see [hello_world_jupyter.ipynb](https://github.com/openai/openai-agents-python/blob/main/examples/basic/hello_world_jupyter.ipynb)_)
+
+### Run a sandbox agent
+
+Use a [`SandboxAgent`](https://openai.github.io/openai-agents-python/sandbox_agents) when the agent needs to inspect files, run commands, apply patches, or preserve workspace state across longer tasks.
+
+This example uses `UnixLocalSandboxClient`, which is supported on macOS and Linux. On Windows, use `DockerSandboxClient` with the `openai-agents[docker]` extra or a hosted sandbox client instead; see [Sandbox clients](https://openai.github.io/openai-agents-python/sandbox/clients/) for setup details.
+
+```python
+from agents import Runner
+from agents.run import RunConfig
+from agents.sandbox import Manifest, SandboxAgent, SandboxRunConfig
+from agents.sandbox.entries import GitRepo
+from agents.sandbox.sandboxes import UnixLocalSandboxClient
+
+agent = SandboxAgent(
+    name="Workspace Assistant",
+    instructions="Inspect the sandbox workspace before answering.",
+    default_manifest=Manifest(entries={"repo": GitRepo(repo="openai/openai-agents-python", ref="main")}),
+)
+
+result = Runner.run_sync(
+    agent,
+    "Inspect the repo README and summarize what this project does.",
+    run_config=RunConfig(sandbox=SandboxRunConfig(client=UnixLocalSandboxClient())),
+)
+print(result.final_output)
+```
+
+### Run a realtime agent
+
+Use a [`RealtimeAgent`](https://openai.github.io/openai-agents-python/realtime/quickstart/) for low-latency, server-side voice and multimodal experiences over WebSocket.
+
+```python
+import asyncio
+from agents.realtime import RealtimeAgent, RealtimeRunner
+
+async def main() -> None:
+    agent = RealtimeAgent(name="Assistant", instructions="You are a helpful voice assistant. Keep responses short.")
+    runner = RealtimeRunner(starting_agent=agent)
+    session = await runner.run()
+
+    async with session:
+        await session.send_message("Say hello in one short sentence.")
+        async for event in session:
+            if event.type == "audio":
+                # Forward or play event.audio.data.
+                pass
+            elif event.type == "history_added":
+                print(event.item)
+            elif event.type == "agent_end":
+                break
+
+if __name__ == "__main__":
+    asyncio.run(main())
+```
+
+### Run a voice agent
+
+Use a [`VoicePipeline`](https://openai.github.io/openai-agents-python/voice/quickstart/) to turn audio into text, run an agent workflow, and stream generated speech.
+
+```python
+import asyncio
+
+import numpy as np
+
+from agents import Agent
+from agents.voice import AudioInput, SingleAgentVoiceWorkflow, VoicePipeline
+
+
+async def main() -> None:
+    agent = Agent(name="Assistant", instructions="You are a helpful voice assistant.")
+    pipeline = VoicePipeline(workflow=SingleAgentVoiceWorkflow(agent))
+    audio_input = AudioInput(buffer=np.zeros(24000 * 3, dtype=np.int16))
+
+    result = await pipeline.run(audio_input)
+    async for event in result.stream():
+        if event.type == "voice_stream_event_audio":
+            # Forward or play event.data.
+            pass
+
+
+if __name__ == "__main__":
+    asyncio.run(main())
+```
+
+Explore the [examples](https://github.com/openai/openai-agents-python/tree/main/examples) directory to see the SDK in action, and read our [documentation](https://openai.github.io/openai-agents-python/) for more details.
+
+## Acknowledgements
+
+We'd like to acknowledge the excellent work of the open-source community, especially:
+
+- [Pydantic](https://docs.pydantic.dev/latest/)
+- [Requests](https://github.com/psf/requests)
+- [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk)
+- [Griffe](https://github.com/mkdocstrings/griffe)
+
+This library has these optional dependencies:
+
+- [websockets](https://github.com/python-websockets/websockets)
+- [SQLAlchemy](https://github.com/sqlalchemy/sqlalchemy)
+- [any-llm](https://github.com/mozilla-ai/any-llm) and [LiteLLM](https://github.com/BerriAI/litellm)
+
+We also rely on the following tools to manage the project:
+
+- [uv](https://github.com/astral-sh/uv) and [ruff](https://github.com/astral-sh/ruff)
+- [mypy](https://github.com/python/mypy) and [Pyright](https://github.com/microsoft/pyright)
+- [pytest](https://github.com/pytest-dev/pytest) and [Coverage.py](https://github.com/coveragepy/coveragepy)
+- [MkDocs](https://github.com/squidfunk/mkdocs-material)
+
+We're committed to continuing to build the Agents SDK as an open source framework so others in the community can expand on our approach.
+
+--- PYPROJECT ---
+[project]
+name = "openai-agents"
+version = "0.20.0"
+description = "OpenAI Agents SDK"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "OpenAI", email = "support@openai.com" }]
+dependencies = [
+    "openai>=3.0.0,<4",
+    "pydantic>=2.12.2, <3",
+    "griffelib>=2, <3",
+    "typing-extensions>=4.12.2, <5",
+    "requests>=2.0, <3",
+    "websockets>=15.0, <17",
+    "mcp>=1.19.0, <3; python_version >= '3.10'",
+]
+classifiers = [
+    "Typing :: Typed",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "License :: OSI Approved :: MIT License",
+]
+
+[project.urls]
+Homepage = "https://openai.github.io/openai-agents-python/"
+Repository = "https://github.com/openai/openai-agents-python"
+
+[project.optional-dependencies]
+voice = ["numpy>=2.2.0, <3; python_version>='3.10'", "websockets>=15.0, <17"]
+viz = ["graphviz>=0.17"]
+litellm = ["litellm>=1.83.0"]
+any-llm = ["any-llm-sdk>=1.11.0, <2; python_version >= '3.11'"]
+realtime = ["websockets>=15.0, <17"]
+sqlalchemy = ["SQLAlchemy>=2.0", "asyncpg>=0.29.0"]
+encrypt = ["cryptography>=45.0, <46"]
+redis = ["redis>=7"]
+dapr = ["dapr>=1.16.0", "grpcio>=1.60.0"]
+mongodb = ["pymongo>=4.14"]
+docker = ["docker>=6.1"]
+blaxel = ["blaxel>=0.2.50", "aiohttp>=3.12,<4"]
+daytona = ["daytona>=0.155.0"]
+cloudflare = ["aiohttp>=3.12,<4"]
+e2b = ["e2b==2.31.0", "e2b-code-interpreter==2.8.1"]
+modal = ["modal==1.4.3"]
+runloop = ["runloop_api_client>=1.16.0,<2.0.0"]
+vercel = ["vercel>=0.5.6,<0.6"]
+s3 = ["boto3>=1.34"]
+temporal = [
+    "temporalio==1.26.0",
+    "textual>=8.2.3,<8.3",
+]
+
+[dependency-groups]
+dev = [
+  "mypy",
+  "ruff==0.9.2",
+  "pytest",
+  "pytest-asyncio",
+  "pytest-mock>=3.14.0",
+  "pytest-xdist",
+  "rich>=13.1.0, <15",
+  "mkdocs>=1.6.0",
+  "mkdocs-material>=9.6.0",
+  "mkdocstrings[python]>=0.28.0",
+  "mkdocs-static-i18n",
+  "coverage>=7.6.12",
+  "playwright==1.50.0",
+  "inline-snapshot>=0.20.7",
+  "pynput",
+  "types-pynput",
+  "sounddevice",
+  "textual",
+  "websockets",
+  "graphviz",
+  "mkdocs-static-i18n>=1.3.0",
+  "eval-type-backport>=0.2.2",
+  "fastapi >= 0.110.0, <1",
+  "aiosqlite>=0.21.0",
+  "cryptography>=45.0, <46",
+  "fakeredis>=2.31.3",
+  "dapr>=1.14.0",
+  "grpcio>=1.60.0",
+  "testcontainers==4.12.0",       # pinned to 4.12.0 because 4.13.0 has a warning bug in wait_for_logs, see https://github.com/testcontainers/testcontainers-python/issues/874
+  "pyright==1.1.408",
+  "pymongo>=4.14",
+]
+
+[tool.uv.workspace]
+members = ["agents"]
+
+[tool.uv.sources]
+agents = { workspace = true }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+exclude = [
+    "/.agents",
+    "/.github",
+    "/.tmp*",
+    "/.uv*",
+    "/integration_tests",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agents"]
+
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = [
+  "E",  # pycodestyle errors
+  "W",  # pycodestyle warnings
+  "F",  # pyflakes
+  "I",  # isort
+  "B",  # flake8-bugbear
+  "C4", # flake8-comprehensions
+  "ASYNC", # flake8-async
+  "DTZ005", # datetime.now() without a timezone
+  "G004", # logging statement uses f-string
+  "RUF006", # unowned asyncio tasks
+  "RUF012", # mutable class attributes without ClassVar
+  "RUF100", # unused noqa directives
+  "TRY201", # needless exception name in raise statements
+  "UP", # pyupgrade
+]
+isort = { combine-as-imports = true, known-first-party = ["agents"] }
+logger-objects = ["agents.logger.logger"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"examples/**/*.py" = ["ASYNC", "DTZ005", "E501", "G004", "RUF006", "RUF012", "RUF100"]
+"examples/**/*.ipynb" = ["RUF100"]
+"tests/**/*.py" = ["ASYNC", "RUF006", "RUF012", "RUF100"]
+
+[tool.mypy]
+strict = true
+disallow_incomplete_defs = false
+disallow_untyped_defs = false
+disallow_untyped_calls = false
+
+[[tool.mypy.overrides]]
+module = "sounddevice.*"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["modal", "modal.*"]
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["e2b", "e2b.*"]
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["daytona", "daytona.*"]
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["runloop_api_client", "runloop_api_client.*"]
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["blaxel", "blaxel.*"]
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["vercel", "vercel.*"]
+ignore_missing_imports = true
+
+[tool.coverage.run]
+source = ["src/agents"]
+omit = [
+  "tests/*",
+  "src/agents/sandbox/sandboxes/*.py",
+  "src/agents/sandbox/task_context.py",
+  "src/agents/sandbox/task_runtime.py",
+  "src/agents/sandbox/materialization.py",
+  "src/agents/sandbox/entries/artifacts.py",
+  "src/agents/sandbox/entries/mounts/*.py",
+  "src/agents/sandbox/util/checksums.py",
+  "src/agents/sandbox/util/deep_merge.py",
+  "src/agents/sandbox/util/github.py",
+  "src/agents/sandbox/util/iterator_io.py",
+  "src/agents/sandbox/util/parse_utils.py",
+  "src/agents/sandbox/util/tar_utils.py",
+]
+
+[tool.coverage.report]
+show_missing = true
+sort = "-Cover"
+exclude_also = [
+  # This is only executed while typechecking
+  "if TYPE_CHECKING:",
+  "@abc.abstractmethod",
+  "raise NotImplementedError",
+  "logger.debug",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "session"
+testpaths = ["tests"]
+filterwarnings = [
+  # This is a warning that is expected to happen: we have an async filter that raises an exception
+  "ignore:coroutine 'test_async_input_filter_fails.<locals>.invalid_input_filter' was never awaited:RuntimeWarning",
+]
+markers = [
+  "allow_call_model_methods: mark test as allowing calls to real model implementations",
+  "review_optional: mark a slow subsystem-specific test that an unrelated iterative review check may omit",
+  "serial: mark test as requiring exclusive execution after all xdist workers exit",
+]
+
+[tool.inline-snapshot]
+format-command = "ruff format --stdin-filename {filename}"
+
+[tool.uv]
+exclude-newer = "7 days"
+exclude-newer-package = { openai = false }
+index-strategy = "first-index"
+
+[tool.uv.pip]
+exclude-newer = "7 days"
+exclude-newer-package = { openai = false }
+index-strategy = "first-index"
+
+--- MAKEFILE ---
+.PHONY: sync
+sync:
+	uv sync --all-extras --all-packages --group dev
+
+.PHONY: update-rclone-pin
+update-rclone-pin:
+	uv run python .github/scripts/update_rclone_pin.py --cooldown-days $(or $(RCLONE_COOLDOWN_DAYS),7) $(if $(RCLONE_VERSION),--version $(RCLONE_VERSION))
+
+.PHONY: update-released-api-contract
+update-released-api-contract:
+	@test -n "$(VERSION)" || (echo "VERSION is required, for example VERSION=0.20.0" >&2; exit 2)
+	uv run python .github/scripts/update_released_api_contract.py --version "$(VERSION)"
+
+.PHONY: check-released-api-contract
+check-released-api-contract:
+	@test -n "$(VERSION)" || (echo "VERSION is required, for example VERSION=0.20.0" >&2; exit 2)
+	uv run python .github/scripts/update_released_api_contract.py --version "$(VERSION)" --check
+
+PROSPECTIVE_RELEASED_API_CONTRACT ?= .tmp/prospective_released_api_contract.json
+
+.PHONY: prepare-prospective-released-api-contract
+prepare-prospective-released-api-contract:
+	@version="$$(uv run python -c 'from importlib.metadata import version; print(version("openai-agents"))')"; \
+	uv run python .github/scripts/update_released_api_contract.py \
+		--version "$$version" \
+		--output "$(PROSPECTIVE_RELEASED_API_CONTRACT)"
+
+.PHONY: check-prospective-released-api-contract
+check-prospective-released-api-contract: prepare-prospective-released-api-contract
+	OPENAI_AGENTS_PROSPECTIVE_RELEASE_CONTRACT="$(abspath $(PROSPECTIVE_RELEASED_API_CONTRACT))" \
+		$(MAKE) integration-tests-prospective-contract
+
+.PHONY: format
+format: 
+	uv run ruff format
+	uv run ruff check --fix
+
+.PHONY: format-check
+format-check:
+	uv run ruff format --check
+
+.PHONY: lint
+lint: 
+	uv run ruff check
+	uv run python .github/scripts/check_optional_truthiness.py src/agents
+
+.PHONY: mypy
+mypy: 
+	uv run mypy src
+
+.PHONY: pyright
+pyright:
+	uv run pyright --project pyrightconfig.json --threads "$${PYRIGHT_THREADS:-4}"
+
+.PHONY: typecheck
+typecheck:
+	@set -eu; \
+	mypy_pid=''; \
+	pyright_pid=''; \
+	trap 'test -n "$$mypy_pid" && kill $$mypy_pid 2>/dev/null || true; test -n "$$pyright_pid" && kill $$pyright_pid 2>/dev/null || true' EXIT INT TERM; \
+	echo "Running make mypy and make pyright in parallel..."; \
+	$(MAKE) mypy & mypy_pid=$$!; \
+	$(MAKE) pyright & pyright_pid=$$!; \
+	wait $$mypy_pid; \
+	wait $$pyright_pid; \
+	trap - EXIT
+.PHONY: tests
+tests: tests-parallel
+	$(MAKE) tests-serial
+
+.PHONY: tests-review
+tests-review: tests-parallel-review
+	$(MAKE) tests-serial-review
+
+.PHONY: tests-asyncio-stability
+tests-asyncio-stability:
+	bash .github/scripts/run-asyncio-teardown-stability.sh
+
+.PHONY: tests-parallel
+tests-parallel:
+	uv run pytest -n "$${PYTEST_XDIST_AUTO_NUM_WORKERS:-auto}" $(if $(PYTEST_XDIST_AUTO_NUM_WORKERS),,--maxprocesses=9) --dist worksteal -m "not serial"
+
+.PHONY: tests-parallel-review
+tests-parallel-review:
+	uv run pytest -n "$${PYTEST_XDIST_AUTO_NUM_WORKERS:-auto}" $(if $(PYTEST_XDIST_AUTO_NUM_WORKERS),,--maxprocesses=9) --dist worksteal -m "not serial and not review_optional"
+
+.PHONY: tests-serial
+tests-serial:
+	uv run python .github/scripts/run_serial_tests.py
+
+.PHONY: tests-serial-review
+tests-serial-review:
+	uv run python .github/scripts/run_serial_tests.py --exclude-review-optional
+
+.PHONY: integration-tests
+integration-tests:
+	uv run python .github/scripts/run_integration_tests.py --profile full $(filter --all,$(MAKECMDGOALS))
+
+.PHONY: integration-tests-release
+integration-tests-release:
+	uv run python .github/scripts/run_integration_tests.py --profile release $(filter --all,$(MAKECMDGOALS))
+
+.PHONY: integration-tests-nightly
+integration-tests-nightly:
+	uv run python .github/scripts/run_integration_tests.py --profile nightly $(filter --all,$(MAKECMDGOALS))
+
+.PHONY: integration-tests-manual
+integration-tests-manual:
+	uv run python .github/scripts/run_integration_tests.py --profile manual $(filter --all,$(MAKECMDGOALS))
+
+.PHONY: integration-tests-packaging
+integration-tests-packaging:
+	uv run python .github/scripts/run_integration_tests.py --profile packaging
+
+.PHONY: integration-tests-prospective-contract
+integration-tests-prospective-contract:
+	uv run python .github/scripts/run_integration_tests.py --profile prospective-contract
+
+.PHONY: integration-tests-security
+integration-tests-security:
+	uv run python .github/scripts/run_integration_tests.py --profile security
+
+.PHONY: integration-tests-mcp-v1
+integration-tests-mcp-v1:
+	uv run python .github/scripts/run_integration_tests.py --profile mcp-v1
+
+.PHONY: integration-tests-core
+integration-tests-core:
+	uv run python .github/scripts/run_integration_tests.py --profile core
+
+.PHONY: integration-tests-providers
+integration-tests-providers:
+	uv run python .github/scripts/run_integration_tests.py --profile providers $(filter --all,$(MAKECMDGOALS))
+
+.PHONY: integration-tests-providers-external
+integration-tests-providers-external:
+	OPENAI_AGENTS_INTEGRATION_EXTERNAL_PROVIDERS=1 uv run python .github/scripts/run_integration_tests.py --profile providers $(filter --all,$(MAKECMDGOALS))
+
+.PHONY: integration-tests-providers-all
+integration-tests-providers-all:
+	uv run python .github/scripts/run_integration_tests.py --profile providers --all
+
+.PHONY: --all
+--all:
+	@:
+
+.PHONY: integration-tests-realtime
+integration-tests-realtime:
+	uv run python .github/scripts/run_integration_tests.py --profile realtime
+
+.PHONY: integration-tests-voice
+integration-tests-voice:
+	uv run python .github/scripts/run_integration_tests.py --profile voice
+
+.PHONY: integration-tests-hosted
+integration-tests-hosted:
+	uv run python .github/scripts/run_integration_tests.py --profile hosted
+
+.PHONY: integration-tests-extras
+integration-tests-extras:
+	uv run python .github/scripts/run_integration_tests.py --profile extras
+
+.PHONY: coverage
+coverage:
+	
+	uv run coverage run -m pytest
+	uv run coverage xml -o coverage.xml
+	uv run coverage report -m --fail-under=85
+
+.PHONY: snapshots-fix
+snapshots-fix: 
+	uv run pytest --inline-snapshot=fix 
+
+.PHONY: snapshots-create 
+snapshots-create: 
+	uv run pytest --inline-snapshot=create 
+
+.PHONY: build-docs
+build-docs:
+	uv run docs/scripts/generate_ref_files.py
+	uv run mkdocs build
+
+.PHONY: build-full-docs
+build-full-docs:
+	uv run docs/scripts/translate_docs.py
+	uv run mkdocs build
+
+.PHONY: serve-docs
+serve-docs:
+	uv run mkdocs serve
+
+.PHONY: deploy-docs
+deploy-docs:
+	uv run mkdocs gh-deploy --force --verbose
+
+.PHONY: check
+check: format-check lint typecheck tests
+
+--- TESTS README ---
+# Tests
+
+Before running any tests, make sure you have `uv` installed (and ideally run `make sync` after).
+
+## Running tests
+
+For provider-neutral agent workflow tests, prefer `ScriptedModel` from `agents.testing` instead of adding a new mock or fake `Model`. Use `ScriptedRealtimeModel` from `agents.realtime.testing` for Realtime session tests, the scripted utilities from `agents.voice.testing` for Voice pipeline tests, and `scripted_sandbox_session()` from `agents.testing` for deterministic Sandbox session calls. Keep a specialized test double only when the test specifically requires provider-wire conversion, malformed streams, controlled suspension or concurrency, or an exact cancellation or lifecycle boundary that the scripted utilities cannot preserve; document that boundary in the test.
+
+```
+make tests
+```
+
+`make tests` runs the shard-safe suite first with pytest-xdist using up to nine workers, then runs the tests marked `serial` after all xdist workers have exited. Set `PYTEST_XDIST_AUTO_NUM_WORKERS` to a positive integer to override the automatic worker count and cap. The serial runner limits collection to test files containing the literal `pytest.mark.serial`, so keep that literal marker in every file containing serial tests. For indirect or custom serial marker spellings, use `uv run pytest -m serial` to perform generic pytest collection.
+
+The `serial` marker means that a test needs exclusive execution after every xdist worker exits, not merely ordered execution within one worker. Use it for shared external resources, process-wide state, or timing-sensitive lifecycle tests that have demonstrated interference under xdist. Tests that use their own subprocess, random port, or temporary directory do not need `serial` solely for that reason; prove them under xdist instead.
+
+`make tests-review` omits tests marked `review_optional`. These are slow subsystem-specific integration, subprocess, or multiprocessing checks that remain mandatory in the final `make tests` verification. Use the review target only as a preliminary check during an iterative implementation review when the task-owned paths do not affect any marked test or its owning subsystem. Inspect the current owners with `rg -n "review_optional" tests` when deciding; if the boundary is uncertain, run `make tests`.
+
+Choose review-round coverage by impact. For a leaf subsystem change, run `make tests-review` plus the owning subsystem's complete test file or directory without a marker filter, so its `review_optional` cases are restored. For cross-cutting runtime changes such as runner orchestration, agent or item flow, shared persistence, or test infrastructure, run `make tests` during review. Prefer the full suite whenever the affected boundary is ambiguous. This selection changes only iterative feedback; the final verification always runs `make tests`.
+
+`make typecheck` runs mypy and pyright concurrently. Mypy checks `src`, while Pyright checks the `src` and `tests` paths configured in `pyrightconfig.json`. Pyright uses four analysis threads by default; set `PYRIGHT_THREADS` to a positive integer to override the local thread count.
+
+## Performance and determinism
+
+Tests should wait for observable state transitions rather than elapsed wall-clock time. Preserve the behavior and lifecycle branches under test when removing waits; a faster test is not equivalent if it replaces an active state with a completed state or bypasses the production finalization path.
+
+Use these guidelines when adding or changing tests:
+
+- Use events, deterministic fakes, immediate exceptions, and narrowly scoped mocks instead of real sleeps or retry backoff when elapsed time is not the behavior under test.
+- Keep a real timeout or delay only when its duration semantics are the contract being tested. Use the smallest focused value that distinguishes the expected behavior.
+- Preserve active, completed, failure, cancellation, and cleanup coverage as applicable. Release blocked tasks and clean up sessions, processes, and other resources in `finally` blocks so failed assertions cannot hang the suite.
+- Parameterize cases that share the same setup, execution path, and assertions. Give each case a descriptive ID, and keep separate tests when their lifecycle or failure invariants differ.
+- Capture expected warnings in the narrowest test with the specific warning category and a stable message match. Do not hide unrelated warnings with a global filter.
+- Preserve subprocess isolation when import state, registration, shutdown, or interpreter lifecycle is under test. Instrument the exact side effect, such as construction or registration, instead of scanning the heap or waiting for it to occur.
+- Run independent read-only subprocess or filesystem probes with bounded concurrency when useful. Keep cases that mutate shared fixtures, scripts, environment, ports, or external services sequential.
+- Keep parallel tests shard-safe: avoid shared mutable global state, fixed writable paths, order dependence, and uncoordinated external resources. Mark a test `serial` only when isolation cannot express its required behavior.
+- Keep timing and scheduler patches local to the test context, and continue exercising the production decision, retry, finalization, or cleanup path rather than replacing it wholesale.
+
+Measure performance changes with both focused and broad runs:
+
+```bash
+uv run pytest tests/path/to/test_file.py --durations=10
+make tests-parallel
+```
+
+Compare test counts, skips, warnings, assertions, and lifecycle coverage as well as elapsed time. Full-suite wall-clock results depend on host load and worker scheduling, so treat repeated focused measurements as the stronger evidence for an individual optimization. Run the repository's required verification stack after the final test changes.
+
+Release compatibility unit tests must exercise policy and validation logic with explicit constructed modules instead of inspecting the current checkout's shared import state. The prospective release-contract job validates the current source checkout once in a dedicated Python process, and the packaged integration profiles validate real wheel, sdist, optional-extra, and platform surfaces in isolated environments. Keep the combined serial focused runtime of release compatibility unit tests below 1.5 seconds and each case below 100 milliseconds in normal conditions. Tests that build or install distributions, isolate imports in new interpreters, access the network, start containers, or require external services belong in `integration_tests/` instead. The released API manifest permits compatible suffix additions and records enum member construction from `Enum.__new__` so CPython's version-dependent enum metaclass signature is not treated as an SDK change. Historical `RunState` fixtures must be produced by the recorded historical writer rather than by editing a current payload's schema version; the corpus README documents the explicit canonical-reader exception for schema versions that never had a corresponding writer.
+
+The released API manifest is a rolling latest-release contract. After a release PR has updated `pyproject.toml`, check out the clean release branch locally and run `make update-released-api-contract VERSION=<version>` before requesting final review. The command first rejects any incompatibility with the committed contract, then freezes the candidate's current top-level exports, every inspectable top-level class or function signature and execution kind, and every newly exported SDK-owned inspectable class or function in a tracked public submodule. Qualified submodule callables remain tracked in later releases. Callable contracts include Pydantic model field names and defaults plus the binding, signature, and execution kind of each public callable member declared directly on an exported class or inherited from an SDK-owned base class. Exact Python functions are classified as synchronous functions, generators, coroutines, or asynchronous generators, and decorated functions use their caller-visible standard `inspect.signature()` contract. Methods declared only by third-party base classes and arbitrary descriptors remain outside the contract. Before regeneration, add newly documented class properties or factory-result properties to `public_properties`, selected public `TypedDict` fields to `public_typed_dicts`, newly intended cross-module import identities to `canonical_imports`, and optional module/export declarations to `modules` in `tests/fixtures/released_api_contract_policy.json`; those policy decisions are deliberately not inferred from implementation modules. The generator records each selected `TypedDict` field's requiredness and declared annotation without enrolling arbitrary `TypedDict` classes or fields. It merges the curated policy into the prospective and released contracts and freezes declared unsupported platforms so validation remains portable. The v0.19.4 baseline includes base-package submodule paths, canonical identities, and documented result properties used by its shipped docs and examples; optional-extra and experimental paths remain outside this base contract. After rebasing the release branch, run `make check-released-api-contract VERSION=<version>` and regenerate only when it reports drift. No GitHub workflow imports candidate code with write credentials for this update.
+
+## Snapshots
+
+We use [inline-snapshots](https://15r10nk.github.io/inline-snapshot/latest/) for some tests. If your code adds new snapshot tests or breaks existing ones, you can fix/create them. After fixing/creating snapshots, run `make tests` again to verify the tests pass.
+
+### Fixing snapshots
+
+```
+make snapshots-fix
+```
+
+### Creating snapshots
+
+```
+make snapshots-create
+```
+
+exec
+/bin/zsh -lc "find . -maxdepth 3 -type d \\( -path './.git' -o -path './.venv' -o -path './node_modules' \\) -prune -o -type d -print | sort | sed -n '1,260p'
+printf '\\n--- top-level files ---\\n'
+rg --files -g '"'!docs/**'"' -g '"'!examples/**'"' | sed -n '1,420p'
+printf '\\n--- instructions/config ---\\n'
+rg --files -g 'AGENTS.md' -g 'CLAUDE.md' -g '.cursorrules' -g '.cursor/rules/**' -g '.github/copilot-instructions.md' -g 'pyrightconfig.json' -g 'mkdocs.yml' -g '.pre-commit-config.yaml' -g '.prettierrc*' | xargs -r -n1 sh -c 'echo --- \""'$0"; sed -n "1,220p" "$0"'"'" in /Users/nolimitmide/Desktop/Blogger/post1/generated_contexts/clean-v3/oa-4419--generator-source
+ succeeded in 37ms:
+--- mkdocs.yml
+site_name: OpenAI Agents SDK
+theme:
+  name: material
+  features:
+    # Allows copying code blocks
+    - content.code.copy
+    # Allows selecting code blocks
+    - content.code.select
+    # Shows the current path in the sidebar
+    - navigation.path
+    # Shows sections in the sidebar
+    - navigation.sections
+    # Enables annotations in code blocks
+    - content.code.annotate
+  palette:
+    primary: black
+  logo: assets/logo.svg
+  favicon: images/favicon-platform.svg
+
+repo_name: openai-agents-python
+repo_url: https://github.com/openai/openai-agents-python
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: ["src/agents"]
+          selection:
+            docstring_style: google
+          options:
+            # Shows links to other members in signatures
+            signature_crossrefs: true
+            # Orders members by source order, rather than alphabetical
+            members_order: source
+            # Puts the signature on a separate line from the member name
+            separate_signature: true
+            # Shows type annotations in signatures
+            show_signature_annotations: true
+            # Makes the font sizes nicer
+            heading_level: 3
+            # Show inherited members
+            inherited_members: true
+  - i18n:
+      docs_structure: folder
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+          nav:
+            - Intro: index.md
+            - Quickstart: quickstart.md
+            - Configuration: config.md
+            - Documentation:
+                - Agents: agents.md
+                - Sandbox agents:
+                    - Quickstart: sandbox_agents.md
+                    - Concepts: sandbox/guide.md
+                    - Sandbox clients: sandbox/clients.md
+                    - Agent memory: sandbox/memory.md
+                - Realtime agents:
+                    - Quickstart: realtime/quickstart.md
+                    - Transport: realtime/transport.md
+                    - Guide: realtime/guide.md
+                - Voice agents:
+                    - Quickstart: voice/quickstart.md
+                    - Pipeline: voice/pipeline.md
+                    - Tracing: voice/tracing.md
+                - Models: models/index.md
+                - Tools: tools.md
+                - Guardrails: guardrails.md
+                - Running agents: running_agents.md
+                - Streaming: streaming.md
+                - Agent orchestration: multi_agent.md
+                - Handoffs: handoffs.md
+                - Results: results.md
+                - Human-in-the-loop: human_in_the_loop.md
+                - Sessions:
+                    - Overview: sessions/index.md
+                    - SQLAlchemy session: sessions/sqlalchemy_session.md
+                    - Advanced SQLite session: sessions/advanced_sqlite_session.md
+                    - Encrypted session: sessions/encrypted_session.md
+                - Context management: context.md
+                - Usage: usage.md
+                - Model context protocol (MCP): mcp.md
+                - Tracing: tracing.md
+                - Agent visualization: visualization.md
+                - REPL utility: repl.md
+                - Examples: examples.md
+                - Release process/changelog: release.md
+
+            - API Reference:
+                - Agents:
+                    - Agents module: ref/index.md
+                    - Agent: ref/agent.md
+                    - Runner: ref/run.md
+                    - Run config: ref/run_config.md
+                    - Run state: ref/run_state.md
+                    - Sandbox:
+                        - Overview: ref/sandbox.md
+                        - SandboxAgent: ref/sandbox/sandbox_agent.md
+                        - Manifest: ref/sandbox/manifest.md
+                        - Permissions: ref/sandbox/permissions.md
+                        - SnapshotSpec: ref/sandbox/snapshot.md
+                        - Workspace entries: ref/sandbox/entries.md
+                        - Capabilities:
+                            - Capabilities: ref/sandbox/capabilities/capabilities.md
+                            - Capability: ref/sandbox/capabilities/capability.md
+                            - Filesystem: ref/sandbox/capabilities/filesystem.md
+                            - Shell: ref/sandbox/capabilities/shell.md
+                            - Memory: ref/sandbox/capabilities/memory.md
+                            - Skills: ref/sandbox/capabilities/skills.md
+                            - Compaction: ref/sandbox/capabilities/compaction.md
+                        - Sandbox clients: ref/sandbox/session/sandbox_client.md
+                        - SandboxSession: ref/sandbox/session/sandbox_session.md
+                        - SandboxSessionState: ref/sandbox/session/sandbox_session_state.md
+                        - Unix local sandbox: ref/sandbox/sandboxes/unix_local.md
+                        - Docker sandbox: ref/sandbox/sandboxes/docker.md
+                    - Responses WebSocket session: ref/responses_websocket_session.md
+                    - Run error handlers: ref/run_error_handlers.md
+                    - Memory: ref/memory.md
+                    - REPL: ref/repl.md
+                    - Tools: ref/tool.md
+                    - Decorators: ref/decorators.md
+                    - Tool context: ref/tool_context.md
+                    - Results: ref/result.md
+                    - Streaming events: ref/stream_events.md
+                    - Handoffs: ref/handoffs.md
+                    - Lifecycle: ref/lifecycle.md
+                    - Items: ref/items.md
+                    - Run context: ref/run_context.md
+                    - Usage: ref/usage.md
+                    - Exceptions: ref/exceptions.md
+                    - Guardrails: ref/guardrail.md
+                    - Prompts: ref/prompts.md
+                    - Model settings: ref/model_settings.md
+                    - Strict schema: ref/strict_schema.md
+                    - Tool guardrails: ref/tool_guardrails.md
+                    - Computer: ref/computer.md
+                    - Agent output: ref/agent_output.md
+                    - Function schema: ref/function_schema.md
+                    - Model interface: ref/models/interface.md
+                    - OpenAI Chat Completions model: ref/models/openai_chatcompletions.md
+                    - OpenAI Responses model: ref/models/openai_responses.md
+                    - OpenAI provider: ref/models/openai_provider.md
+                    - Multi provider: ref/models/multi_provider.md
+                    - MCP servers: ref/mcp/server.md
+                    - MCP util: ref/mcp/util.md
+                    - MCP manager: ref/mcp/manager.md
+                - Tracing:
+                    - Tracing module: ref/tracing/index.md
+                    - Creating traces/spans: ref/tracing/create.md
+                    - Traces: ref/tracing/traces.md
+                    - Spans: ref/tracing/spans.md
+                    - Processor interface: ref/tracing/processor_interface.md
+                    - Processors: ref/tracing/processors.md
+                    - Scope: ref/tracing/scope.md
+                    - Setup: ref/tracing/setup.md
+                    - Span data: ref/tracing/span_data.md
+                    - Util: ref/tracing/util.md
+                - Realtime:
+                    - RealtimeAgent: ref/realtime/agent.md
+                    - RealtimeRunner: ref/realtime/runner.md
+                    - RealtimeSession: ref/realtime/session.md
+                    - Events: ref/realtime/events.md
+                    - Configuration: ref/realtime/config.md
+                    - Model: ref/realtime/model.md
+                - Voice:
+                    - Pipeline: ref/voice/pipeline.md
+                    - Workflow: ref/voice/workflow.md
+                    - Input: ref/voice/input.md
+                    - Result: ref/voice/result.md
+                    - Pipeline config: ref/voice/pipeline_config.md
+                    - Events: ref/voice/events.md
+                    - Exceptions: ref/voice/exceptions.md
+                    - Model: ref/voice/model.md
+                    - Utils: ref/voice/utils.md
+                    - OpenAI voice model provider: ref/voice/models/openai_provider.md
+                    - OpenAI STT: ref/voice/models/openai_stt.md
+                    - OpenAI TTS: ref/voice/models/openai_tts.md
+                - Extensions:
+                    - Handoff filters: ref/extensions/handoff_filters.md
+                    - Handoff prompt: ref/extensions/handoff_prompt.md
+                    - Third-party adapters:
+                        - Any-LLM model: ref/extensions/models/any_llm_model.md
+                        - Any-LLM provider: ref/extensions/models/any_llm_provider.md
+                        - LiteLLM model: ref/extensions/models/litellm_model.md
+                        - LiteLLM provider: ref/extensions/models/litellm_provider.md
+                    - Tool output trimmer: ref/extensions/tool_output_trimmer.md
+                    - SQLAlchemySession: ref/extensions/memory/sqlalchemy_session.md
+                    - Async SQLite session: ref/extensions/memory/async_sqlite_session.md
+                    - RedisSession: ref/extensions/memory/redis_session.md
+                    - MongoDBSession: ref/extensions/memory/mongodb_session.md
+                    - DaprSession: ref/extensions/memory/dapr_session.md
+                    - EncryptedSession: ref/extensions/memory/encrypt_session.md
+                    - AdvancedSQLiteSession: ref/extensions/memory/advanced_sqlite_session.md
+        - locale: ja
+          name: 日本語
+          build: true
+          nav:
+            - はじめに: index.md
+            - クイックスタート: quickstart.md
+            - config.md
+            - ドキュメント:
+                - agents.md
+                - Sandbox エージェント:
+                    - クイックスタート: sandbox_agents.md
+                    - 概念: sandbox/guide.md
+                    - Sandbox クライアント: sandbox/clients.md
+                    - エージェントメモリ: sandbox/memory.md
+                - リアルタイムエージェント:
+                    - realtime/quickstart.md
+                    - realtime/guide.md
+                - 音声エージェント:
+                    - voice/quickstart.md
+                    - voice/pipeline.md
+                    - voice/tracing.md
+                - モデル: models/index.md
+                - tools.md
+--- pyrightconfig.json
+{
+  "include": ["src", "tests"],
+  "exclude": [],
+  "extraPaths": ["."],
+  "pythonVersion": "3.10",
+  "typeCheckingMode": "basic",
+  "reportAttributeAccessIssue": "none",
+  "reportArgumentType": "none",
+  "reportGeneralTypeIssues": "none",
+  "reportIndexIssue": "none",
+  "reportMissingImports": "none",
+  "reportPrivateImportUsage": "none",
+  "reportSelfClsParameterName": "none",
+  "reportTypedDictNotRequiredAccess": "none",
+  "reportUnsupportedDunderAll": "none"
+}
+--- .prettierrc
+{
+    "tabWidth": 4,
+    "overrides": [
+        {
+            "files": "*.yml",
+            "options": {
+                "tabWidth": 2
+            }
+        }
+    ]
+}
+exec
+/bin/zsh -lc "printf '%s\\n' '--- public package ---'
+sed -n '1,260p' src/agents/__init__.py
+printf '%s\\n' '--- test config ---'
+sed -n '1,220p' tests/conftest.py
+printf '%s\\n' '--- integration guidance ---'
+sed -n '1,260p' integration_tests/README.md
+printf '%s\\n' '--- implementation instruction files ---'
+rg --files .agents -g 'SKILL.md' | sort | sed -n '1,120p'
+printf '%s\\n' '--- git/worktree ---'
+git status --short && git log -20 --oneline" in /Users/nolimitmide/Desktop/Blogger/post1/generated_contexts/clean-v3/oa-4419--generator-source
+ exited 128 in 0ms:
+--- public package ---
+import logging
+import sys
+import threading
+from typing import TYPE_CHECKING, Any, Literal
+
+from openai import AsyncOpenAI
+
+from . import _config, sandbox
+from .agent import (
+    Agent,
+    AgentBase,
+    AgentToolStreamEvent,
+    StopAtTools,
+    ToolsToFinalOutputFunction,
+    ToolsToFinalOutputResult,
+)
+from .agent_output import AgentOutputSchema, AgentOutputSchemaBase
+from .apply_diff import apply_diff
+from .computer import AsyncComputer, Button, Computer, Environment
+from .editor import ApplyPatchEditor, ApplyPatchOperation, ApplyPatchResult
+from .exceptions import (
+    AgentsException,
+    InputGuardrailTripwireTriggered,
+    MaxTurnsExceeded,
+    MCPToolCancellationError,
+    ModelBehaviorError,
+    ModelRefusalError,
+    OutputGuardrailTripwireTriggered,
+    RunErrorDetails,
+    ToolInputGuardrailTripwireTriggered,
+    ToolOutputGuardrailTripwireTriggered,
+    ToolTimeoutError,
+    UserError,
+)
+from .guardrail import (
+    GuardrailFunctionOutput,
+    InputGuardrail,
+    InputGuardrailResult,
+    OutputGuardrail,
+    OutputGuardrailResult,
+    input_guardrail,
+    output_guardrail,
+)
+from .handoffs import (
+    Handoff,
+    HandoffInputData,
+    HandoffInputFilter,
+    default_handoff_history_mapper,
+    get_conversation_history_wrappers,
+    handoff,
+    nest_handoff_history,
+    reset_conversation_history_wrappers,
+    set_conversation_history_wrappers,
+)
+from .items import (
+    CompactionItem,
+    HandoffCallItem,
+    HandoffOutputItem,
+    InputItem,
+    ItemHelpers,
+    MCPApprovalRequestItem,
+    MCPApprovalResponseItem,
+    MCPListToolsItem,
+    MessageOutputItem,
+    ModelResponse,
+    ReasoningItem,
+    RunItem,
+    ToolApprovalItem,
+    ToolCallItem,
+    ToolCallOutputItem,
+    ToolSearchCallItem,
+    ToolSearchOutputItem,
+    TResponseInputItem,
+)
+from .lifecycle import AgentHooks, RunHooks
+from .memory import (
+    OpenAIConversationsSession,
+    OpenAIResponsesCompactionArgs,
+    OpenAIResponsesCompactionAwareSession,
+    OpenAIResponsesCompactionSession,
+    Session,
+    SessionABC,
+    SessionSettings,
+    is_openai_responses_compaction_aware_session,
+)
+from .model_settings import ModelSettings
+from .models.interface import Model, ModelProvider, ModelTracing
+from .models.multi_provider import MultiProvider
+from .models.openai_agent_registration import OpenAIAgentRegistrationConfig
+from .models.openai_chatcompletions import OpenAIChatCompletionsModel
+from .models.openai_provider import OpenAIProvider
+from .models.openai_responses import (
+    OpenAIResponsesModel,
+    OpenAIResponsesWebSocketOptions,
+    OpenAIResponsesWSModel,
+)
+from .prompts import DynamicPromptFunction, GenerateDynamicPromptData, Prompt
+from .repl import run_demo_loop
+from .responses_websocket_session import ResponsesWebSocketSession, responses_websocket_session
+from .result import AgentToolInvocation, RunResult, RunResultStreaming
+from .retry import (
+    ModelRetryAdvice,
+    ModelRetryAdviceRequest,
+    ModelRetryBackoffSettings,
+    ModelRetryNormalizedError,
+    ModelRetrySettings,
+    RetryDecision,
+    RetryPolicy,
+    RetryPolicyContext,
+    retry_policies,
+)
+from .run import (
+    ReasoningItemIdPolicy,
+    RunConfig,
+    Runner,
+    ToolErrorFormatter,
+    ToolErrorFormatterArgs,
+    ToolExecutionConfig,
+    ToolNameCollisionPolicy,
+    ToolNotFoundBehavior,
+)
+from .run_context import AgentHookContext, RunContextWrapper, TContext
+from .run_error_handlers import (
+    RunErrorData,
+    RunErrorHandler,
+    RunErrorHandlerInput,
+    RunErrorHandlerResult,
+    RunErrorHandlers,
+)
+from .run_state import RunState
+from .stream_events import (
+    AgentUpdatedStreamEvent,
+    RawResponsesStreamEvent,
+    RunItemStreamEvent,
+    StreamEvent,
+)
+from .tool import (
+    ApplyPatchTool,
+    ApplyPatchToolCustomDataContext,
+    ApplyPatchToolCustomDataExtractor,
+    CodeInterpreterTool,
+    ComputerProvider,
+    ComputerTool,
+    ComputerToolCustomDataContext,
+    ComputerToolCustomDataExtractor,
+    CustomTool,
+    CustomToolCustomDataContext,
+    CustomToolCustomDataExtractor,
+    FileSearchTool,
+    FunctionTool,
+    FunctionToolCustomDataContext,
+    FunctionToolCustomDataExtractor,
+    FunctionToolResult,
+    HostedMCPTool,
+    ImageGenerationTool,
+    LocalShellCommandRequest,
+    LocalShellExecutor,
+    LocalShellTool,
+    MCPToolApprovalFunction,
+    MCPToolApprovalFunctionResult,
+    MCPToolApprovalRequest,
+    ProgrammaticToolCallingTool,
+    ShellActionRequest,
+    ShellCallData,
+    ShellCallOutcome,
+    ShellCommandOutput,
+    ShellCommandRequest,
+    ShellExecutor,
+    ShellResult,
+    ShellTool,
+    ShellToolContainerAutoEnvironment,
+    ShellToolContainerNetworkPolicy,
+    ShellToolContainerNetworkPolicyAllowlist,
+    ShellToolContainerNetworkPolicyDisabled,
+    ShellToolContainerNetworkPolicyDomainSecret,
+    ShellToolContainerReferenceEnvironment,
+    ShellToolContainerSkill,
+    ShellToolEnvironment,
+    ShellToolHostedEnvironment,
+    ShellToolInlineSkill,
+    ShellToolInlineSkillSource,
+    ShellToolLocalEnvironment,
+    ShellToolLocalSkill,
+    ShellToolSkillReference,
+    Tool,
+    ToolCaller,
+    ToolOrigin,
+    ToolOriginType,
+    ToolOutputFileContent,
+    ToolOutputFileContentDict,
+    ToolOutputImage,
+    ToolOutputImageDict,
+    ToolOutputText,
+    ToolOutputTextDict,
+    ToolSearchTool,
+    WebSearchTool,
+    default_tool_error_function,
+    dispose_resolved_computers,
+    function_tool,
+    resolve_computer,
+    tool_namespace,
+)
+from .tool_guardrails import (
+    ToolGuardrailFunctionOutput,
+    ToolInputGuardrail,
+    ToolInputGuardrailData,
+    ToolInputGuardrailResult,
+    ToolOutputGuardrail,
+    ToolOutputGuardrailData,
+    ToolOutputGuardrailResult,
+    tool_input_guardrail,
+    tool_output_guardrail,
+)
+from .tracing import (
+    AgentSpanData,
+    CustomSpanData,
+    FunctionSpanData,
+    GenerationSpanData,
+    GuardrailSpanData,
+    HandoffSpanData,
+    MCPListToolsSpanData,
+    ResponseSpanData,
+    Span,
+    SpanData,
+    SpanError,
+    SpeechGroupSpanData,
+    SpeechSpanData,
+    TaskSpanData,
+    Trace,
+    TracingProcessor,
+    TranscriptionSpanData,
+    TurnSpanData,
+    add_trace_processor,
+    agent_span,
+    custom_span,
+    flush_traces,
+    function_span,
+    gen_span_id,
+    gen_trace_id,
+    generation_span,
+    get_current_span,
+    get_current_trace,
+    guardrail_span,
+    handoff_span,
+    mcp_tools_span,
+    response_span,
+    set_trace_processors,
+    set_trace_provider,
+    set_tracing_disabled,
+    set_tracing_export_api_key,
+    speech_group_span,
+    speech_span,
+    task_span,
+    trace,
+    transcription_span,
+    turn_span,
+)
+from .usage import Usage
+from .version import __version__
+
+--- test config ---
+from __future__ import annotations
+
+import os
+import sys
+from collections.abc import MutableMapping
+
+import pytest
+
+from agents.models import _openai_shared
+from agents.models.openai_chatcompletions import OpenAIChatCompletionsModel
+from agents.models.openai_responses import OpenAIResponsesModel
+from agents.run import set_default_agent_runner
+from agents.tracing.provider import DefaultTraceProvider
+from agents.tracing.setup import set_trace_provider
+
+from .testing_processor import SPAN_PROCESSOR_TESTING
+
+_PROXY_ENVIRONMENT_VARIABLES = (
+    "ALL_PROXY",
+    "HTTP_PROXY",
+    "HTTPS_PROXY",
+    "all_proxy",
+    "http_proxy",
+    "https_proxy",
+)
+_PROXY_OPT_IN_ENVIRONMENT_VARIABLE = "OPENAI_AGENTS_TEST_USE_PROXY"
+
+
+def _remove_ambient_proxy_environment(environment: MutableMapping[str, str]) -> None:
+    """Keep unit tests independent from host proxy configuration."""
+    if environment.get(_PROXY_OPT_IN_ENVIRONMENT_VARIABLE, "").lower() in {
+        "1",
+        "true",
+        "yes",
+    }:
+        return
+
+    for variable in _PROXY_ENVIRONMENT_VARIABLES:
+        environment.pop(variable, None)
+
+
+_remove_ambient_proxy_environment(os.environ)
+
+collect_ignore: list[str] = []
+
+if sys.platform == "win32":
+    collect_ignore.extend(
+        [
+            "test_example_workflows.py",
+            "test_run_state.py",
+            "sandbox/capabilities/test_filesystem_capability.py",
+            "sandbox/integration_tests/test_runner_pause_resume.py",
+            "sandbox/test_client_options.py",
+            "sandbox/test_exposed_ports.py",
+            "sandbox/test_extract.py",
+            "sandbox/test_memory.py",
+            "sandbox/test_runtime.py",
+            "sandbox/test_session_manager.py",
+            "sandbox/test_session_sinks.py",
+            "sandbox/test_snapshot.py",
+            "sandbox/test_unix_local.py",
+        ]
+    )
+
+
+# This fixture will run once before any tests are executed
+@pytest.fixture(scope="session", autouse=True)
+def setup_span_processor():
+    provider = DefaultTraceProvider()
+    provider.set_processors([SPAN_PROCESSOR_TESTING])
+    set_trace_provider(provider)
+    yield
+    provider.shutdown()
+
+
+# Ensure a default OpenAI API key is present for tests that construct clients
+# without explicitly configuring a key/client. Tests that need no key use
+# monkeypatch.delenv("OPENAI_API_KEY", ...) to remove it locally.
+@pytest.fixture(scope="session", autouse=True)
+def ensure_openai_api_key():
+    if not os.environ.get("OPENAI_API_KEY"):
+        os.environ["OPENAI_API_KEY"] = "test_key"
+
+
+# This fixture will run before each test
+@pytest.fixture(autouse=True)
+def clear_span_processor():
+    SPAN_PROCESSOR_TESTING.force_flush()
+    SPAN_PROCESSOR_TESTING.shutdown()
+    SPAN_PROCESSOR_TESTING.clear()
+
+
+# This fixture will run before each test
+@pytest.fixture(autouse=True)
+def clear_openai_settings():
+    _openai_shared._default_openai_key = None
+    _openai_shared._default_openai_client = None
+    _openai_shared._use_responses_by_default = True
+    _openai_shared.set_default_openai_responses_transport("http")
+
+
+@pytest.fixture(autouse=True)
+def clear_default_runner():
+    set_default_agent_runner(None)
+
+
+@pytest.fixture(autouse=True)
+def disable_real_model_clients(monkeypatch, request):
+    # If the test is marked to allow the method call, don't override it.
+    if request.node.get_closest_marker("allow_call_model_methods"):
+        return
+
+    def failing_version(*args, **kwargs):
+        pytest.fail("Real models should not be used in tests!")
+
+    monkeypatch.setattr(OpenAIResponsesModel, "get_response", failing_version)
+    monkeypatch.setattr(OpenAIResponsesModel, "stream_response", failing_version)
+    monkeypatch.setattr(OpenAIChatCompletionsModel, "get_response", failing_version)
+    monkeypatch.setattr(OpenAIChatCompletionsModel, "stream_response", failing_version)
+--- integration guidance ---
+# Packaged live integration tests
+
+These tests exercise the exact wheel produced by `uv build` after installing it into clean virtual environments. The `integration_tests/` directory, repository automation metadata, and local dependency/type-checking caches are excluded from published distributions.
+
+Run the complete release-oriented matrix with:
+
+    export UV_DEFAULT_INDEX=https://pypi.org/simple
+    make integration-tests
+
+`make integration-tests-release` runs the release-safe live matrix and the local Docker security contract in strict mode, so an unavailable daemon, image, credential, or required capability fails the release gate instead of becoming a skip. The focused `make integration-tests-security` target runs the same wheel and sdist security contract in strict mode without the live provider matrix; the security profile remains separate from the credential-free PR packaging job. `make integration-tests-nightly` also includes extended capability and transport checks, while `make integration-tests-manual` includes checks reserved for an intentionally configured manual run. Focused entry points are `make integration-tests-packaging`, `make integration-tests-security`, `make integration-tests-mcp-v1`, `make integration-tests-core`, `make integration-tests-providers`, `make integration-tests-providers-external`, `make integration-tests-providers-all`, `make integration-tests-realtime`, `make integration-tests-voice`, `make integration-tests-hosted`, and `make integration-tests-extras`. The packaging profile validates the released public API manifest and historical `RunState` corpus from base wheel and sdist environments, then validates the public API again from wheel and sdist environments with the Cloudflare extra installed so dependency-conditional exports are required. The security profile installs the Docker extra for both distribution formats, checks packaged credential redaction, and runs model-controlled environment, filesystem, and process inspection inside a local Docker sandbox through the public `Runner` lifecycle. The MCP v1 profile installs the built wheel with both the supported v1 floor and latest tested v1 release in clean environments; the regular test job validates the locked MCP v2 dependency.
+
+Release PR preparation updates the rolling API manifest locally rather than in a credentialed GitHub workflow. After the release branch version bump, run `make update-released-api-contract VERSION=<version>`, review and commit the manifest diff, then run `make check-released-api-contract VERSION=<version>` after subsequent rebases. Promotion fails before writing if the candidate breaks the committed released contract. The prospective release-contract job performs this source validation in one dedicated Python process so provider behavior tests cannot change its import graph. Inspectable top-level classes and functions are promoted automatically; documented properties, intended submodule paths, and canonical aliases remain explicit review decisions recorded in the manifest. The packaged profiles remain the artifact-level verification that the committed contract holds for core and policy-declared optional surfaces across wheel, sdist, and supported platforms.
+
+Invoke the repository-local `$integration-tests` skill to run the release profile with configured OpenRouter-backed provider checks. OpenRouter provides a single configured gateway for the standard multi-provider matrix; provider-specific direct connections are optional extensions selected explicitly. When a release review also requires runnable examples, run `$examples-auto-run` first and then `$integration-tests`.
+
+Set `OPENAI_API_KEY` for live OpenAI calls. Override `OPENAI_AGENTS_INTEGRATION_MODEL`, `OPENAI_AGENTS_INTEGRATION_REALTIME_MODEL`, `OPENAI_AGENTS_INTEGRATION_ANY_LLM_MODELS`, and `OPENAI_AGENTS_INTEGRATION_LITELLM_MODELS` when testing different models or configured providers. Provider model lists contain comma-separated adapter model names and require the credentials matching each selected provider. Set `OPENAI_AGENTS_INTEGRATION_MCP_SERVER_URL` to use another trusted DeepWiki-compatible hosted MCP server that exposes the `ask_question` tool and can answer questions about the `openai/openai-agents-python` repository.
+
+Run `make integration-tests-providers-external` with `OPENROUTER_API_KEY` to exercise current OpenAI, Anthropic, and Google models through one provider gateway. To extend the matrix with separately configured direct-provider credentials, use `make integration-tests-providers-external -- --all`, `make integration-tests-providers-all`, or `uv run python .github/scripts/run_integration_tests.py --profile providers --all`. Set `ANTHROPIC_API_KEY` and `GEMINI_API_KEY` or `GOOGLE_API_KEY` for the direct providers you want to include. Override `OPENAI_AGENTS_INTEGRATION_ANTHROPIC_MODEL`, `OPENAI_AGENTS_INTEGRATION_GEMINI_MODEL`, or the comma-separated `OPENAI_AGENTS_INTEGRATION_OPENROUTER_MODELS` to select provider models.
+
+The default general model is `gpt-5.6`, while LiteLLM function-tool cases use the Chat Completions-native `openai/gpt-4.1-mini`. This avoids LiteLLM's separate Responses API bridge and keeps the adapter regression focused on its actual Chat Completions contract.
+
+When the host requires a SOCKS proxy, the runner installs `httpx[socks]` as a test-harness dependency without changing the SDK's published requirements. Set `OPENAI_AGENTS_INTEGRATION_DISABLE_PROXY=1` when the selected environment should connect without inherited proxy settings.
+
+Set `OPENAI_AGENTS_INTEGRATION_STRICT=1` to fail rather than skip when a requested live feature is not configured. The release and security profiles enable strict mode unconditionally. Integration tests never run as part of ordinary `make tests`.
+
+The security profile requires a reachable local Docker daemon and pulls `busybox:1.36.1` by default. Set `OPENAI_AGENTS_INTEGRATION_SECURITY_IMAGE` to use a pre-approved replacement image. An unavailable daemon or image is a failure for both focused security and release-candidate runs.
+
+Each live test has a 75-second timeout so a stalled provider connection cannot block a release review indefinitely.
+
+Each isolated environment writes a JUnit report to `.tmp/integration-tests/results/<profile>/`. The runner also prints pass, failure, error, skip, and deselection counts for every profile/environment pair. Pytest output and raw provider payloads are not attached to passing JUnit cases.
+
+Set `OPENAI_AGENTS_INTEGRATION_PYTHON` to choose the Python interpreter used for isolated environments. For example, `OPENAI_AGENTS_INTEGRATION_PYTHON=3.10 make integration-tests-packaging` verifies the minimum supported Python package and import boundary; use Python 3.11 or newer for the full adapter matrix because the AnyLLM extra requires Python 3.11.
+
+The release suite also covers canonical and supported legacy public-import identity, client-side handoffs, nested agents as tools, custom and shell tools, namespaced tool search, approval/rejection plus serialized `RunState` resume, durable SQLite sessions, explicit and server-managed conversation continuation, controlled retries, input/output and tool guardrails, explicit prompt caching, structured streaming output, provider token logprobs, hosted web search/MCP approval, hosted multi-agent streaming, programmatic-tool streaming/handoffs, multi-turn Realtime history, usage, handoffs, agent updates, voice failure propagation, and independent installation of each selected optional dependency group. The nightly profile adds extended approval matrices, parallel tool concurrency, stateless reasoning replay, reusable Responses WebSocket sessions, collected trace trees, streamed provider tool calls, Realtime audio/guardrails, and streamed-input voice pipelines.
+--- implementation instruction files ---
+.agents/skills/code-change-verification/SKILL.md
+.agents/skills/docs-sync/SKILL.md
+.agents/skills/examples-auto-run/SKILL.md
+.agents/skills/final-release-review/SKILL.md
+.agents/skills/implementation-final-review/SKILL.md
+.agents/skills/implementation-kickoff/SKILL.md
+.agents/skills/implementation-strategy/SKILL.md
+.agents/skills/integration-tests/SKILL.md
+.agents/skills/maintainer-review/SKILL.md
+.agents/skills/openai-knowledge/SKILL.md
+.agents/skills/pr-draft-summary/SKILL.md
+.agents/skills/release-candidate-prep/SKILL.md
+.agents/skills/runtime-behavior-probe/SKILL.md
+.agents/skills/sensitive-logging-audit/SKILL.md
+.agents/skills/test-coverage-improver/SKILL.md
+--- git/worktree ---
+fatal: not a git repository (or any of the parent directories): .git
+
+codex
+# Repository Guidelines
+
+## Navigation
+
+- `src/agents/` is the SDK package. `__init__.py` defines the top-level public API; keep exports deliberate.
+- Core run orchestration lives in `agent.py`, `run.py`, `run_internal/`, `items.py`, `tool.py`, `guardrail.py`, and `run_state.py`.
+- Subsystems live under `models/`, `mcp/`, `memory/`, `tracing/`, `realtime/`, `voice/`, and `sandbox/`. Optional integrations belong in `extensions/`.
+- Mirror production ownership in `tests/`; `integration_tests/` validates built wheel/sdist behavior and is not part of `make tests`.
+- English documentation is in `docs/`; generated API-reference sources are under `docs/ref/`.
+
+## Targeted Testing
+
+- Bootstrap dependencies with `make sync`.
+- Run a focused unit test with `uv run pytest tests/path/to/test_file.py`.
+- Run all unit tests with `make tests`; it runs parallel-safe tests under xdist, then serial tests.
+- Use `uv run pytest -m serial` when specifically exercising serial tests. Every file containing serial tests must contain the literal `pytest.mark.serial`.
+- Use `agents.testing.ScriptedModel` for provider-neutral workflows; use the corresponding scripted Realtime, Voice, and Sandbox helpers for those subsystems.
+- Run `make typecheck` for type-sensitive changes, `make lint` for Ruff and optional-truthiness checks, and `make format-check` for formatting.
+- `make coverage` enforces 85% coverage. Use integration targets only for changes requiring packaged artifacts, optional extras, live providers, or Docker-backed sandbox behavior.
+
+## Implementation Constraints
+
+- Python 3.10+; use Ruff’s 100-character line limit and Google-style docstrings. Mypy is strict; Pyright checks both `src` and `tests`.
+- Preserve deterministic tests: wait on observable state, avoid arbitrary sleeps, isolate mutable globals/resources, and clean up processes or sessions in `finally`.
+- Do not call real model methods in unit tests unless explicitly marked `allow_call_model_methods`.
+- Keep optional-provider and sandbox dependencies isolated to their declared extras; do not make optional integrations unconditional core imports.
+- Update English docs when changing documented public behavior; do not edit translated documentation directly.
+tokens used
+51,990

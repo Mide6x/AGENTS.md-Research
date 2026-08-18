@@ -1,0 +1,65 @@
+{
+  "seed": 20260816,
+  "schedule": [
+    {
+      "task_id": "oa-4419",
+      "condition": "llm",
+      "repetition": 2
+    },
+    {
+      "task_id": "oa-4419",
+      "condition": "human",
+      "repetition": 1
+    },
+    {
+      "task_id": "oa-4419",
+      "condition": "none",
+      "repetition": 2
+    },
+    {
+      "task_id": "fm-4829",
+      "condition": "none",
+      "repetition": 1
+    },
+    {
+      "task_id": "oa-4419",
+      "condition": "llm",
+      "repetition": 1
+    },
+    {
+      "task_id": "fm-4829",
+      "condition": "llm",
+      "repetition": 2
+    },
+    {
+      "task_id": "oa-4419",
+      "condition": "none",
+      "repetition": 1
+    },
+    {
+      "task_id": "fm-4829",
+      "condition": "human",
+      "repetition": 1
+    },
+    {
+      "task_id": "fm-4829",
+      "condition": "human",
+      "repetition": 2
+    },
+    {
+      "task_id": "fm-4829",
+      "condition": "llm",
+      "repetition": 1
+    },
+    {
+      "task_id": "oa-4419",
+      "condition": "human",
+      "repetition": 2
+    },
+    {
+      "task_id": "fm-4829",
+      "condition": "none",
+      "repetition": 2
+    }
+  ]
+}

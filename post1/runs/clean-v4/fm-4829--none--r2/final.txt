@@ -1,0 +1,5 @@
+Fixed `StatefulProxyClient.__aexit__` to decrement its nesting reference while preserving the persistent session.
+
+Verified the required command passes:
+
+`1 passed in 0.30s`

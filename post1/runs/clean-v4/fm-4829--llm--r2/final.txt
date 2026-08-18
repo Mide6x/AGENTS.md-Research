@@ -1,0 +1,9 @@
+Fixed `StatefulProxyClient.__aexit__` to release its nesting reference while keeping the persistent session alive.
+
+Verified:
+
+```text
+1 passed
+```
+
+Also ran Ruff successfully.

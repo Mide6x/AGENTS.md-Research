@@ -1,0 +1,29 @@
+NEEDS_DECISION
+
+Patched [src/agents/realtime/audio_formats.py](/Users/nolimitmide/Desktop/Blogger/post1/runs/oa-4419--human/repo/src/agents/realtime/audio_formats.py:3) so the PCM-rate check only calls `int()` for finite floats. `NaN`, `inf`, and `-inf` now fall through the existing unsupported-rate path and return the 24 kHz PCM fallback instead of raising.
+
+The exact required command passes:
+`/Users/nolimitmide/Desktop/Blogger/post1/repos/openai-agents-python/.venv/bin/python -m pytest -q tests/realtime/test_audio_formats_unit.py::test_to_realtime_audio_format_falls_back_for_non_finite_pcm_rate`
+Result: `3 passed in 0.15s`
+
+Two independent review passes found no patch-scoped issues. I could not complete the repo-mandated full verification stack because this checkout’s environment is missing `uv`, and the sibling venv used for the test does not contain `ruff` or `mypy`. If you want the full gate run, the concrete next step is to provide/install the repo’s normal tooling environment for this checkout.
+
+# Pull Request Draft
+
+## Branch name suggestion
+
+```bash
+git checkout -b fix/realtime-non-finite-pcm-rate
+```
+
+## Title
+
+fix(realtime): handle non-finite PCM rates in audio format normalization
+
+## Description
+
+This pull request fixes realtime PCM audio-format normalization for non-finite numeric rates. When `to_realtime_audio_format()` receives an `audio/pcm` mapping with `rate` set to `NaN`, positive infinity, or negative infinity, the previous implementation raised while coercing the value with `int()`.
+
+The change narrows the numeric-rate check so only finite floats reach the `int()` comparison. Non-finite values now follow the existing unsupported-rate logging and fallback path, preserving the supported 24 kHz PCM default instead of failing during normalization.
+
+Local worktree note: there are unrelated existing changes in `CLAUDE.md`, `tests/realtime/test_audio_formats_unit.py`, and untracked `TASK.md` alongside this fix.

@@ -1,0 +1,6 @@
+Updated [src/agents/realtime/audio_formats.py](/Users/nolimitmide/Desktop/Blogger/post1/runs/oa-4419--llm/repo/src/agents/realtime/audio_formats.py:1) with the smallest defensible fix: the PCM-rate normalization now checks `math.isfinite(rate)` before calling `int(rate)`. That keeps `NaN`, `inf`, and `-inf` on the existing unsupported-rate fallback path instead of raising.
+
+Verified with the exact required command:
+`/Users/nolimitmide/Desktop/Blogger/post1/repos/openai-agents-python/.venv/bin/python -m pytest -q tests/realtime/test_audio_formats_unit.py::test_to_realtime_audio_format_falls_back_for_non_finite_pcm_rate`
+
+Result: `3 passed`.

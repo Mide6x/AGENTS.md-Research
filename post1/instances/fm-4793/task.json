@@ -1,0 +1,27 @@
+{
+  "task_id": "fm-4793",
+  "repo": "PrefectHQ/fastmcp",
+  "repo_dir": "repos/fastmcp",
+  "pr_number": 4793,
+  "title": "fix(openapi): extract parameter-level example and examples",
+  "url": "https://github.com/PrefectHQ/fastmcp/pull/4793",
+  "merge_commit": "2061bc46c746f609a5cf63f972f04670a24e25bb",
+  "body": "OpenAPI parsing drops parameter-level example and examples declarations. Preserve those values, resolve references, and ensure parameter-level examples take precedence over schema-level examples while remaining JSON-serializable.",
+  "source_files": [
+    "fastmcp_slim/fastmcp/utilities/openapi/parser.py"
+  ],
+  "test_files": [
+    "tests/utilities/openapi/test_parser.py"
+  ],
+  "test_targets": [
+    "tests/utilities/openapi/test_parser.py::TestParameterExamples::test_parameter_example_propagation"
+  ],
+  "base_commit": "e108bc539e6bc380ecf82d227cc474adeae88e32",
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/utilities/openapi/test_parser.py::TestParameterExamples::test_parameter_example_propagation"
+  ]
+}

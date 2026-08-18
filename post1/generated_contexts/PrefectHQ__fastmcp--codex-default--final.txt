@@ -1,0 +1,60 @@
+# AGENTS.md
+
+## Scope
+FastMCP is a `uv` workspace with three Python packages:
+
+- `fastmcp_slim/fastmcp/`: main framework code. Most server, client, tool, resource, prompt, CLI, and shared utility changes belong here.
+- `fastmcp_remote/fastmcp_remote/`: stdio bridge for remote MCP servers.
+- `fastmcp_tasks/fastmcp_tasks/`: background task support.
+
+Top-level `fastmcp` is a meta package; most implementation work is in the workspace members above.
+
+## Navigation
+Primary source areas inside `fastmcp_slim/fastmcp/`:
+
+- `server/`: server runtime, auth, middleware, providers, transforms
+- `client/`: client SDK, auth, transports, sampling
+- `tools/`, `resources/`, `prompts/`: core MCP component types
+- `apps/`: app-facing functionality
+- `cli/`: `fastmcp` CLI
+- `utilities/`: shared infrastructure
+
+Tests are split by subsystem under `tests/`, including `server/`, `client/`, `tools/`, `resources/`, `prompts/`, `apps/`, `tasks/`, `utilities/`, `conformance/`, and `integration_tests/`.
+
+Docs live in `docs/`. Mintlify navigation is configured in `docs/docs.json`; new docs pages must be added there to appear in the site.
+
+## Implementation constraints
+When changing shared MCP behavior across tools, resources, resource templates, or prompts, read `fastmcp_slim/fastmcp/utilities/components.py` first. `FastMCPComponent.key` is the canonical identity; prefer `item.key` over ad hoc `name` / `uri` / `uri_template` matching.
+
+Keep package exports narrow:
+
+- Do not add eager re-exports that pull heavy or optional modules into `__init__.py`.
+- Prefer importing from specific submodules unless a type is truly part of the top-level public surface.
+
+Do not manually edit generated documentation/schema outputs:
+
+- `docs/python-sdk/**`
+- `docs/public/schemas/**`
+- `fastmcp_slim/fastmcp/utilities/mcp_server_config/v1/schema.json`
+
+If you change settings in `fastmcp_slim/fastmcp/settings.py`, update `docs/more/settings.mdx`.
+
+File size limits are enforced by `loq.toml`. Default limit is 1000 lines, with a few explicit exceptions; if a change legitimately needs a larger file, update `loq.toml`.
+
+## Testing
+Use the repo’s required sequence before considering work complete:
+
+1. `uv sync`
+2. `uv run pytest -n auto`
+3. `uv run prek run --all-files`
+
+Pytest defaults worth knowing from `pyproject.toml`:
+
+- default timeout is 5 seconds
+- tests run with `FASTMCP_TEST_MODE=1`
+- markers include `integration`, `client_process`, `subprocess_heavy`, and `conformance`
+
+`conformance` tests require Node.js / `npx`.
+
+## Change expectations
+Follow existing patterns and keep code readable over clever. New behavior should come with tests in the matching subsystem directory. Fix root causes in the relevant code path rather than adding compensating logic elsewhere.

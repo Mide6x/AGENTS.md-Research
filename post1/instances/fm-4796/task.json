@@ -1,0 +1,27 @@
+{
+  "task_id": "fm-4796",
+  "repo": "PrefectHQ/fastmcp",
+  "repo_dir": "repos/fastmcp",
+  "pr_number": 4796,
+  "title": "Fix partial parameter hints on Python 3.14",
+  "url": "https://github.com/PrefectHQ/fastmcp/pull/4796",
+  "merge_commit": "6be0ac8e15d35ff8f5121266855bc34c1158c9a1",
+  "body": "Python 3.14 partial-wrapped task tools lose annotations for unbound parameters. Partial callables should retain hints for the remaining visible parameters so argument coercion and validation still work.",
+  "source_files": [
+    "fastmcp_slim/fastmcp/tools/function_tool.py"
+  ],
+  "test_files": [
+    "tests/tasks/server/test_task_tools.py"
+  ],
+  "test_targets": [
+    "tests/tasks/server/test_task_tools.py::test_resolve_param_hints_handles_partials"
+  ],
+  "base_commit": "052889a3597fe11fb9fe922fe407ddbfb9341766",
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/tasks/server/test_task_tools.py::test_resolve_param_hints_handles_partials"
+  ]
+}

@@ -1,0 +1,6 @@
+Fixed `StatefulProxyClient.__aexit__` to release its nesting reference without disconnecting the persistent session.
+
+Verified:
+
+- Requested regression test: `1 passed`
+- Focused Ruff check: passed

@@ -1,0 +1,6 @@
+Adjusted `StatefulProxyClient.__aexit__` in [fastmcp_slim/fastmcp/server/providers/proxy.py](/Users/nolimitmide/Desktop/Blogger/post1/runs/fm-4829--none/repo/fastmcp_slim/fastmcp/server/providers/proxy.py:1806) so it decrements the shared nesting counter under lock instead of doing nothing. That releases the finished context-manager reference without tearing down the persistent backend session, which allows a later reconnect after the session task dies.
+
+Verified with the exact requested command:
+`/Users/nolimitmide/Desktop/Blogger/post1/repos/fastmcp/.venv/bin/python -m pytest -q tests/server/providers/proxy/test_stateful_proxy_client.py::TestStatefulProxyClient::test_reconnects_after_persistent_session_ends`
+
+It passes.

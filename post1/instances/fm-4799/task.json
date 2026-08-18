@@ -1,0 +1,27 @@
+{
+  "task_id": "fm-4799",
+  "repo": "PrefectHQ/fastmcp",
+  "repo_dir": "repos/fastmcp",
+  "pr_number": 4799,
+  "title": "Backport CIMD assertion audience fix to v3",
+  "url": "https://github.com/PrefectHQ/fastmcp/pull/4799",
+  "merge_commit": "538611b50be30e6ed90a27d083e0847e25a62c51",
+  "body": "OAuthProxy should validate client assertion audiences against the same normalized token endpoint URL it advertises. Bare-origin base URLs currently produce a double slash and break spec-following clients.",
+  "source_files": [
+    "fastmcp_slim/fastmcp/server/auth/oauth_proxy/proxy.py"
+  ],
+  "test_files": [
+    "tests/server/auth/oauth_proxy/test_oauth_proxy.py"
+  ],
+  "test_targets": [
+    "tests/server/auth/oauth_proxy/test_oauth_proxy.py::TestCIMDTokenEndpointAudience::test_token_endpoint_url_matches_advertised_metadata"
+  ],
+  "base_commit": "c587bdd854c85052e908a7c8ef8088d108c87174",
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/server/auth/oauth_proxy/test_oauth_proxy.py::TestCIMDTokenEndpointAudience::test_token_endpoint_url_matches_advertised_metadata"
+  ]
+}

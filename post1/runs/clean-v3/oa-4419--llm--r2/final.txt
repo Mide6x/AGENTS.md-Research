@@ -1,0 +1,25 @@
+Fixed PCM rate normalization in [audio_formats.py](/Users/nolimitmide/Desktop/Blogger/post1/runs/clean-v3/oa-4419--llm--r2/repo/src/agents/realtime/audio_formats.py:39): non-finite rates now follow the existing unsupported-rate fallback to 24 kHz instead of raising during `int()` conversion.
+
+Verified:
+
+- Required regression command: 3 passed
+- Full audio-format unit file: 16 passed
+- Python compilation: passed
+
+The required broad verification stack could not start because `uv` is unavailable in this checkout.
+
+# Pull Request Draft
+
+## Branch name suggestion
+
+```sh
+git checkout -b fix/realtime-non-finite-audio-rates
+```
+
+## Title
+
+fix(realtime): handle non-finite PCM audio rates
+
+## Description
+
+This pull request fixes realtime PCM audio-format normalization for NaN and infinite numeric rates. These values now use the existing unsupported-rate fallback to the supported 24 kHz PCM format rather than raising during integer coercion.

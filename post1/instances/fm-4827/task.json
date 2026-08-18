@@ -1,0 +1,27 @@
+{
+  "task_id": "fm-4827",
+  "repo": "PrefectHQ/fastmcp",
+  "repo_dir": "repos/fastmcp",
+  "pr_number": 4827,
+  "title": "Add audience pinning to GoogleTokenVerifier",
+  "url": "https://github.com/PrefectHQ/fastmcp/pull/4827",
+  "merge_commit": "822c82c93f0615eb39645ff6164ffb231e0bbb3f",
+  "body": "GoogleTokenVerifier accepts valid Google credentials but should also support audience pinning so standalone use verifies tokens were minted for the intended OAuth client, not just any Google OAuth client.",
+  "source_files": [
+    "fastmcp_slim/fastmcp/server/auth/providers/google.py"
+  ],
+  "test_files": [
+    "tests/server/auth/providers/test_google.py"
+  ],
+  "test_targets": [
+    "tests/server/auth/providers/test_google.py::TestGoogleProvider::test_verifier_audience_pinned_to_client_id"
+  ],
+  "base_commit": "19d9360cc1106c5ff6074742ed4cb7f16b9985bb",
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/server/auth/providers/test_google.py::TestGoogleProvider::test_verifier_audience_pinned_to_client_id"
+  ]
+}

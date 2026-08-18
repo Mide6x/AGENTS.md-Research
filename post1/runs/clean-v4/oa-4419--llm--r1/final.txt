@@ -1,0 +1,6 @@
+Fixed non-finite PCM rate handling in [audio_formats.py](/Users/nolimitmide/Desktop/Blogger/post1/runs/clean-v4/oa-4419--llm--r1/repo/src/agents/realtime/audio_formats.py:4): rates are now checked with `math.isfinite` before `int()`.
+
+Verification passed:
+
+- Targeted test: 3 passed
+- `tests/realtime/test_audio_formats_unit.py`: 16 passed

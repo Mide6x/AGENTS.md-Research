@@ -1,0 +1,9 @@
+Fixed `StatefulProxyClient.__aexit__` to decrement its nesting reference while keeping the persistent backend session open.
+
+Verified:
+
+```text
+1 passed in 0.33s
+```
+
+Changed [proxy.py](/Users/nolimitmide/Desktop/Blogger/post1/runs/clean-v2/fm-4829--human--r2/repo/fastmcp_slim/fastmcp/server/providers/proxy.py:1806).

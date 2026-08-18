@@ -1,0 +1,27 @@
+{
+  "task_id": "oa-4462",
+  "repo": "openai/openai-agents-python",
+  "repo_dir": "repos/openai-agents-python",
+  "pr_number": 4462,
+  "title": "fix(sandbox): validate view_image raster content",
+  "url": "https://github.com/openai/openai-agents-python/pull/4462",
+  "merge_commit": "4cb461a7e3ad996f499c7e67b01e544cae4e8183",
+  "body": "Fix view_image so raster-looking filenames cannot authorize arbitrary bytes as structured image output. Raster formats should require byte signatures, while SVG and SVGZ should retain their explicit suffix-based compatibility path.",
+  "source_files": [
+    "src/agents/sandbox/capabilities/tools/view_image.py"
+  ],
+  "test_files": [
+    "tests/sandbox/test_view_image_content_validation.py"
+  ],
+  "test_targets": [
+    "tests/sandbox/test_view_image_content_validation.py"
+  ],
+  "base_commit": "fdcec69620cec75bd2a8c962155e56ac9415210f",
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/sandbox/test_view_image_content_validation.py"
+  ]
+}

@@ -1,0 +1,13 @@
+NEEDS_DECISION — Fixed PCM normalization in [audio_formats.py](/Users/nolimitmide/Desktop/Blogger/post1/runs/clean-v4/oa-4419--human--r2/repo/src/agents/realtime/audio_formats.py:39): non-finite numeric rates now use the existing 24 kHz fallback.
+
+Passed:
+- Exact requested regression: 3 passed.
+- `tests/realtime/test_audio_formats_unit.py`: 16 passed.
+- Python compilation check.
+
+Full repository verification is blocked because `make format` cannot find `uv` in this checkout’s environment.
+
+PR draft:
+- Title: `fix(realtime): handle non-finite audio rates`
+- Summary: Safely fall back to 24 kHz PCM when a mapping contains `NaN` or infinity.
+- Test plan: targeted realtime audio-format tests passed.

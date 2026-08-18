@@ -1,0 +1,27 @@
+{
+  "task_id": "oa-4416",
+  "repo": "openai/openai-agents-python",
+  "repo_dir": "repos/openai-agents-python",
+  "pr_number": 4416,
+  "title": "fix(sandbox): keep model paths POSIX-normalized",
+  "url": "https://github.com/openai/openai-agents-python/pull/4416",
+  "merge_commit": "9aba9002935b56d7253d28d99b2a8bca2d2450a7",
+  "body": "Keep sandbox tool path handling independent of the SDK host operating system. Model-provided path strings should be normalized using the sandbox's POSIX rules instead of host-native pathlib behavior.",
+  "source_files": [
+    "src/agents/sandbox/capabilities/tools/shell_tool.py"
+  ],
+  "test_files": [
+    "tests/sandbox/test_posix_tool_paths.py"
+  ],
+  "test_targets": [
+    "tests/sandbox/test_posix_tool_paths.py"
+  ],
+  "base_commit": "6b62225f03d34833d409fcdac608f0860509dfd5",
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/sandbox/test_posix_tool_paths.py"
+  ]
+}

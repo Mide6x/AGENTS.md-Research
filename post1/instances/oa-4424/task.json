@@ -1,0 +1,33 @@
+{
+  "task_id": "oa-4424",
+  "repo": "openai/openai-agents-python",
+  "repo_dir": "repos/openai-agents-python",
+  "pr_number": 4424,
+  "title": "fix(mcp): stop handing the tools cache to callers",
+  "url": "https://github.com/openai/openai-agents-python/pull/4424",
+  "merge_commit": "2b2d7fe4747e36ff327a9af3b3a5d4ede27d3c4b",
+  "body": "The MCP server leaks its live tools cache to callers. Returning the internal cached list lets callers mutate shared state and corrupt later results. The cache must stay internal and callers should receive snapshots.",
+  "source_files": [
+    "src/agents/mcp/server.py"
+  ],
+  "test_files": [
+    "tests/mcp/test_caching.py"
+  ],
+  "test_targets": [
+    "tests/mcp/test_caching.py::test_list_tools_does_not_expose_the_tools_cache",
+    "tests/mcp/test_caching.py::test_list_tools_does_not_expose_the_cache_with_a_no_op_static_filter",
+    "tests/mcp/test_caching.py::test_cached_tools_returns_a_snapshot",
+    "tests/mcp/test_caching.py::test_cached_tools_is_none_before_the_first_list"
+  ],
+  "base_commit": "4e5e7b26956d3f4065c9b8681fd20c6a396011aa",
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/mcp/test_caching.py::test_list_tools_does_not_expose_the_tools_cache",
+    "tests/mcp/test_caching.py::test_list_tools_does_not_expose_the_cache_with_a_no_op_static_filter",
+    "tests/mcp/test_caching.py::test_cached_tools_returns_a_snapshot",
+    "tests/mcp/test_caching.py::test_cached_tools_is_none_before_the_first_list"
+  ]
+}

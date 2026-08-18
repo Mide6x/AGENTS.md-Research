@@ -1,0 +1,27 @@
+{
+  "task_id": "oa-4422",
+  "repo": "openai/openai-agents-python",
+  "repo_dir": "repos/openai-agents-python",
+  "pr_number": 4422,
+  "title": "fix: preserve scripted annotation streaming across Python SDK releases",
+  "url": "https://github.com/openai/openai-agents-python/pull/4422",
+  "merge_commit": "c0f2ff7d8f064fd4e15799ec1c1ae21e2e21cf6f",
+  "body": "Preserve scripted annotation streaming before the next Python SDK release introduces accurately typed annotation-added events. Keep annotation contents, event ordering, and sequence numbers intact across released and upcoming SDK versions.",
+  "source_files": [
+    "src/agents/testing/model.py"
+  ],
+  "test_files": [
+    "tests/test_scripted_model.py"
+  ],
+  "test_targets": [
+    "tests/test_scripted_model.py::test_scripted_model_automatic_stream_emits_text_annotation_events"
+  ],
+  "base_commit": "50d65f65c367a3b09dcd3313ee8d78471c35885e",
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_scripted_model.py::test_scripted_model_automatic_stream_emits_text_annotation_events"
+  ]
+}

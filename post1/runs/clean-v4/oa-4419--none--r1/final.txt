@@ -1,0 +1,3 @@
+Fixed PCM rate normalization in [audio_formats.py](/Users/nolimitmide/Desktop/Blogger/post1/runs/clean-v4/oa-4419--none--r1/repo/src/agents/realtime/audio_formats.py): non-finite numeric rates are now rejected before `int()` coercion and follow the existing 24 kHz fallback.
+
+Verified the exact required command: 3 passed.

@@ -1,0 +1,1517 @@
+Reading additional input from stdin...
+OpenAI Codex v0.147.0
+--------
+workdir: /Users/nolimitmide/Desktop/Blogger/post1/generated_contexts/clean-v2/fm-4829--generator-source
+model: gpt-5.6-terra
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: medium
+reasoning summaries: none
+session id: 01a00bf0-c970-7650-a4ed-838c2047cf42
+--------
+user
+Do not modify any files. Read this repository and write a concise AGENTS.md for future coding agents. Include only repo-specific navigation, targeted testing guidance, and implementation constraints. Do not include review, release, PR, or contributor-process instructions. Output markdown only.
+codex
+I’ll inspect the repository’s structure and existing conventions, then provide a compact, repo-specific `AGENTS.md` draft without changing files.
+exec
+/bin/zsh -lc "pwd && rg --files -g '"'!*node_modules*'"' -g '"'!*.lock'"' | sed -n '1,240p'" in /Users/nolimitmide/Desktop/Blogger/post1/generated_contexts/clean-v2/fm-4829--generator-source
+ succeeded in 0ms:
+/Users/nolimitmide/Desktop/Blogger/post1/generated_contexts/clean-v2/fm-4829--generator-source
+SECURITY.md
+README.md
+fastmcp_remote/fastmcp_remote/py.typed
+fastmcp_remote/fastmcp_remote/cli.py
+fastmcp_remote/fastmcp_remote/__init__.py
+fastmcp_remote/README.md
+fastmcp_remote/pyproject.toml
+tests/test_exceptions.py
+docs/updates.mdx
+logo.py
+docs/python-sdk-pages.json
+dev-docs/v3-notes/prompt-internal-types.md
+dev-docs/v3-notes/resource-internal-types.md
+dev-docs/v3-notes/auth-provider-env-vars.md
+dev-docs/v3-notes/task-meta-parameter.md
+dev-docs/v3-notes/provider-test-pattern.md
+dev-docs/v3-notes/provider-architecture.md
+dev-docs/v3-notes/get-methods-consolidation.md
+dev-docs/v3-notes/v3-features.md
+dev-docs/v3-notes/visibility.md
+docs/servers/lifespan.mdx
+docs/servers/context.mdx
+docs/servers/icons.mdx
+docs/servers/dependency-injection.mdx
+docs/servers/resources.mdx
+docs/servers/composition.mdx
+docs/servers/tool-fingerprinting.mdx
+docs/servers/authorization.mdx
+docs/servers/middleware.mdx
+docs/servers/versioning.mdx
+tests/deprecated/test_settings.py
+tests/deprecated/test_deprecated.py
+docs/integrations/aws-cognito.mdx
+docs/integrations/goose.mdx
+docs/integrations/permit.mdx
+docs/integrations/discord.mdx
+docs/integrations/gemini-cli.mdx
+docs/integrations/propelauth.mdx
+docs/integrations/cursor-install-mcp.png
+docs/integrations/anthropic.mdx
+docs/integrations/mcp-json-configuration.mdx
+docs/integrations/auth0.mdx
+docs/integrations/azure.mdx
+docs/integrations/openapi.mdx
+docs/integrations/google.mdx
+docs/integrations/claude-code.mdx
+docs/integrations/chatgpt.mdx
+docs/integrations/workos.mdx
+docs/integrations/pydantic-ai.mdx
+docs/integrations/fastapi.mdx
+docs/integrations/keycloak.mdx
+docs/integrations/cursor.mdx
+docs/integrations/eunomia-authorization.mdx
+docs/integrations/descope.mdx
+docs/integrations/openai.mdx
+docs/integrations/claude-desktop.mdx
+docs/deployment/server-configuration.mdx
+docs/deployment/sandboxed-agents.mdx
+docs/deployment/prefect-horizon.mdx
+docs/deployment/running-server.mdx
+docs/deployment/http.mdx
+docs/v3-banner.js
+skills/fastmcp-client-cli/SKILL.md
+dev-docs/v4-notes/stateless-session-state.md
+dev-docs/v4-notes/feature-program.md
+dev-docs/v4-notes/change-register.md
+dev-docs/v4-notes/index.md
+dev-docs/v4-notes/known-gaps.md
+dev-docs/v4-notes/protocol-2026.md
+dev-docs/v4-notes/background-tasks.md
+CONTRIBUTING.md
+tests/test_no_legacy_httpx.py
+pyproject.toml
+renovate.json
+justfile
+LICENSE
+loq.toml
+tests/deprecated/server/__init__.py
+tests/deprecated/server/test_include_exclude_tags.py
+tests/deprecated/__init__.py
+tests/deprecated/conftest.py
+fastmcp_slim/README.md
+docs/integrations/images/permit/role_assignment.png
+docs/integrations/images/permit/abac_condition_example.png
+docs/integrations/images/permit/policy_mapping.png
+docs/integrations/images/permit/abac_policy_example.png
+scripts/benchmark_imports.py
+scripts/auto_close_needs_mre.py
+scripts/auto_close_duplicates.py
+scripts/benchmark_http_startup.py
+tests/resources/test_resource_template_meta.py
+tests/resources/test_function_resources.py
+tests/resources/test_resource_template_query_params.py
+tests/resources/test_standalone_decorator.py
+tests/resources/test_resource_template.py
+tests/resources/test_file_resources.py
+tests/resources/test_resource_security.py
+tests/resources/__init__.py
+tests/resources/test_resources.py
+tests/test_apps_prefab.py
+tests/test_apps.py
+tests/test_json_schema_generation.py
+docs/integrations/images/oci/ocieditdomainsettings.png
+docs/integrations/images/oci/ocieditdomainsettingsbutton.png
+docs/integrations/images/oci/ocioauthconfiguration.png
+docs/integrations/images/oci/ociaddapplication.png
+tests/conformance/test_conformance.py
+tests/conformance/expected-failures.yml
+tests/conformance/__init__.py
+tests/conformance/server.py
+tests/test_settings.py
+tests/test_fastmcp_app.py
+docs/v3/servers/lifespan.mdx
+docs/v3/servers/context.mdx
+docs/v3/servers/icons.mdx
+docs/v3/servers/dependency-injection.mdx
+docs/v3/servers/resources.mdx
+docs/v3/servers/composition.mdx
+docs/v3/servers/tool-fingerprinting.mdx
+docs/v3/servers/authorization.mdx
+docs/v3/servers/middleware.mdx
+docs/v3/servers/versioning.mdx
+examples/complex_inputs.py
+examples/desktop.py
+tests/integration_tests/__init__.py
+examples/tool_result_echo.py
+examples/memory.fastmcp.json
+docs/servers/transforms/code-mode.mdx
+docs/servers/transforms/tool-search.mdx
+docs/servers/transforms/prompts-as-tools.mdx
+docs/servers/transforms/namespace.mdx
+docs/servers/transforms/transforms.mdx
+docs/servers/transforms/resources-as-tools.mdx
+docs/servers/transforms/namespacing.mdx
+docs/servers/transforms/tool-transformation.mdx
+docs/servers/logging.mdx
+docs/servers/extensions.mdx
+docs/servers/completions.mdx
+docs/servers/telemetry.mdx
+docs/servers/testing.mdx
+docs/v3/servers/transforms/code-mode.mdx
+docs/servers/progress.mdx
+docs/v3/servers/transforms/tool-search.mdx
+docs/servers/server.mdx
+docs/v3/servers/transforms/prompts-as-tools.mdx
+docs/v3/servers/transforms/namespace.mdx
+docs/v3/servers/transforms/transforms.mdx
+docs/v3/servers/transforms/resources-as-tools.mdx
+docs/v3/servers/transforms/namespacing.mdx
+docs/v3/servers/transforms/tool-transformation.mdx
+docs/v3/servers/logging.mdx
+docs/v3/servers/telemetry.mdx
+docs/v3/servers/testing.mdx
+docs/v3/servers/progress.mdx
+fastmcp_slim/fastmcp/decorators.py
+fastmcp_slim/fastmcp/dependencies.py
+docs/servers/providers/proxy.mdx
+docs/servers/providers/local.mdx
+docs/servers/providers/skills.mdx
+docs/servers/providers/custom.mdx
+docs/servers/providers/filesystem.mdx
+docs/servers/providers/overview.mdx
+docs/servers/sessions.mdx
+docs/servers/sampling.mdx
+docs/servers/pagination.mdx
+examples/code_mode/README.md
+examples/code_mode/client.py
+examples/code_mode/server.py
+docs/v3/servers/server.mdx
+tests/integration_tests/auth/test_github_provider_integration.py
+tests/integration_tests/auth/__init__.py
+tests/integration_tests/auth/test_keycloak_provider_integration.py
+tests/integration_tests/conftest.py
+tests/integration_tests/test_timeout_fix.py
+tests/integration_tests/test_github_mcp_remote.py
+fastmcp_slim/fastmcp/client/dependencies.py
+fastmcp_slim/fastmcp/client/roots.py
+fastmcp_slim/fastmcp/client/_sdk_context_shim.py
+fastmcp_slim/fastmcp/client/progress.py
+fastmcp_slim/fastmcp/client/elicitation.py
+fastmcp_slim/fastmcp/client/messages.py
+fastmcp_slim/fastmcp/client/caching.py
+examples/resources_as_tools/client.py
+examples/resources_as_tools/server.py
+tests/utilities/test_types.py
+tests/utilities/httpx2_mock.py
+tests/utilities/test_cli.py
+tests/utilities/test_asgi_transport.py
+tests/utilities/test_json_schema.py
+tests/client/test_elicitation.py
+docs/integrations/images/authkit/enable_dcr.png
+docs/integrations/huggingface.mdx
+docs/integrations/github.mdx
+docs/integrations/supabase.mdx
+docs/integrations/authkit.mdx
+docs/integrations/scalekit.mdx
+docs/integrations/gemini.mdx
+docs/integrations/oci.mdx
+docs/v3/servers/providers/proxy.mdx
+docs/v3/servers/providers/local.mdx
+docs/v3/servers/providers/skills.mdx
+docs/v3/servers/providers/custom.mdx
+docs/v3/servers/providers/filesystem.mdx
+docs/v3/servers/providers/overview.mdx
+docs/v3/servers/sampling.mdx
+docs/v3/servers/pagination.mdx
+tests/utilities/json_schema_type/cluster_failures.py
+tests/utilities/json_schema_type/test_json_schema_type.py
+tests/utilities/json_schema_type/test_containers.py
+tests/utilities/json_schema_type/test_formats.py
+tests/utilities/json_schema_type/test_constraints.py
+tests/utilities/json_schema_type/test_real_world_schemas.py
+tests/utilities/json_schema_type/__init__.py
+tests/utilities/json_schema_type/test_advanced.py
+tests/utilities/json_schema_type/conftest.py
+tests/utilities/json_schema_type/test_unions.py
+tests/utilities/test_skills.py
+tests/utilities/test_inspect.py
+tests/utilities/test_http.py
+tests/utilities/test_inspect_icons.py
+tests/utilities/test_version_check.py
+tests/utilities/test_async_utils.py
+docs/servers/auth/remote-oauth.mdx
+docs/servers/auth/token-verification.mdx
+docs/servers/auth/oauth-proxy.mdx
+docs/servers/auth/oidc-proxy.mdx
+docs/servers/auth/authentication.mdx
+docs/servers/auth/full-oauth-server.mdx
+docs/servers/auth/multi-auth.mdx
+docs/servers/prompts.mdx
+docs/servers/visibility.mdx
+docs/servers/elicitation.mdx
+docs/servers/tasks.mdx
+docs/servers/storage-backends.mdx
+docs/servers/tools.mdx
+docs/language-dropdown.js
+docs/v2-banner.js
+tests/client/client/test_response_cache.py
+tests/client/client/test_initialize.py
+tests/client/client/test_client.py
+
+exec
+/bin/zsh -lc "sed -n '1,240p' /Users/nolimitmide/.agents/skills/init/SKILL.md && printf '\\n--- ROOT CONFIG ---\\n' && sed -n '1,260p' pyproject.toml && printf '\\n--- JUSTFILE ---\\n' && sed -n '1,220p' justfile && printf '\\n--- README ---\\n' && sed -n '1,220p' README.md" in /Users/nolimitmide/Desktop/Blogger/post1/generated_contexts/clean-v2/fm-4829--generator-source
+ succeeded in 0ms:
+---
+name: init
+description: "Use when the user asks to initialize a repo, create AGENTS.md, generate contributor guidelines, or set up agent-oriented documentation for a codebase."
+disable-model-invocation: true
+metadata:
+  version: 1.3.0
+---
+
+# AGENTS.md Generator
+
+Analyze a codebase and generate a concise, accurate `AGENTS.md` contributor guide.
+
+**Target:** the current working directory, unless user provided another folder as input.
+
+---
+
+## Gather Information
+
+Collect facts about the repository. **Only record what is actually found — never invent information.**
+
+These probes are independent — run them in parallel (e.g., dispatch subagents) when the tooling supports it.
+
+### Repository structure
+
+Map the repo structure (3 levels deep, excluding .git, node_modules, dist, build, __pycache__, .venv and other autogenerated folders). This is analysis input — the output AGENTS.md should describe non-obvious architecture, not list directories. Focus on the "big picture" that requires reading multiple files to understand.
+
+### Build & dev commands
+
+Extract actual command definitions from the project's build system: `package.json` scripts, `Makefile` targets, `pyproject.toml` scripts, `Cargo.toml` bins/workspace members, `go.mod` module path, `docker-compose.yml` services, etc.
+
+### Coding conventions
+
+Check for and record key settings of:
+
+- Linter configs
+- Formatter configs
+- Type checking (note strict mode if applicable)
+- Agent rules: `.cursorrules`, `.cursor/rules/`, `.github/copilot-instructions.md`
+- Pre-commit hooks
+
+If agent rules files exist, read and extract the important parts — focus on conventions that matter for code generation, not verbatim content.
+
+### Git history
+
+Review the last 20 commits to identify commit message conventions and patterns. If this fails (not a git repo or shallow clone), note the limitation and skip.
+
+### Existing documentation
+
+- If `README.md` exists, read it for context about the repo's purpose and setup.
+- If `AGENTS.md` already exists, read it — you'll be improving it rather than starting fresh.
+- If `CLAUDE.md` exists, read it for additional context.
+
+---
+
+## Generate AGENTS.md
+
+### Document requirements
+
+- Title: `# Repository Guidelines`
+- 200-400 words (exceed only if complexity genuinely demands it)
+- Direct, instructional tone
+- No repetition across sections
+
+### Sections to include (omit any that lack evidence)
+
+**## Project Structure & Module Organization**
+Architecture that requires reading multiple files to understand. Omit anything obvious from opening a single file.
+
+**## Build, Test, and Development Commands**
+Actual commands from the build system. Include how to run a single test.
+
+**## Coding Style & Naming Conventions**
+Enforced rules from linter/formatter configs. Include tool names.
+
+**## Testing Guidelines**
+Test framework, how to run tests, coverage requirements if any.
+
+**## Commit & Pull Request Guidelines**
+Commit conventions derived from actual git history. Note any PR templates.
+
+Add other sections only if facts strongly support them (e.g., Architecture Overview, Agent Instructions).
+
+### What to never include
+
+Do not include generic development practices such as:
+- "Write unit tests for all new utilities"
+- "Use meaningful variable names"
+
+Do not invent sections like "Common Development Tasks" or "Tips for Development" unless the repo's own documentation expressly contains them. Do not list every file — only document what is non-obvious.
+
+### New vs existing
+
+- **Existing AGENTS.md:** Fix inaccuracies, fill gaps, remove generic advice, ensure commands are current. Preserve correct, specific content. Present the diff and ask to confirm before overwriting.
+- **New AGENTS.md:** Write directly to the repository root. No confirmation needed.
+
+---
+
+## Validate
+
+Before finalizing, verify:
+
+- Every command mentioned actually exists in the build system
+- Every file path mentioned exists in the repo
+- No generic advice slipped in
+- No repeated information across sections
+- The document stays within the target word count
+- Agent rules are incorporated (woven into relevant sections, not dumped verbatim)
+
+---
+
+## Principles
+
+- **Never fabricate** — if a section has no evidence, omit it entirely
+- **Prefer commands over prose** — `npm test` over "run the test suite"
+- **Big picture only** — architecture that spans multiple files, skip the obvious
+- **Incorporate agent rules** — weave important parts of .cursorrules or copilot instructions into relevant sections
+- **Respect existing work** — in improvement mode, preserve correct specific content
+- **Conciseness is quality** — every sentence must earn its place
+
+--- ROOT CONFIG ---
+[project]
+name = "fastmcp"
+dynamic = ["version", "dependencies", "optional-dependencies"]
+description = "The fast, Pythonic way to build MCP servers and clients."
+authors = [{ name = "Jeremiah Lowin" }]
+requires-python = ">=3.10"
+readme = "README.md"
+license = "Apache-2.0"
+keywords = [
+    "mcp",
+    "mcp server",
+    "mcp client",
+    "model context protocol",
+    "fastmcp",
+    "llm",
+    "agent",
+]
+classifiers = [
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://gofastmcp.com"
+Repository = "https://github.com/PrefectHQ/fastmcp"
+Documentation = "https://gofastmcp.com"
+
+[build-system]
+requires = ["hatchling", "uv-dynamic-versioning>=0.7.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+source = "uv-dynamic-versioning"
+
+[tool.hatch.build.targets.wheel]
+bypass-selection = true
+only-include = []
+exclude = ["/*"]
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.metadata.hooks.uv-dynamic-versioning]
+dependencies = [
+    "fastmcp-slim[client,server]=={{ version }}",
+]
+
+[tool.hatch.metadata.hooks.uv-dynamic-versioning.optional-dependencies]
+anthropic = ["fastmcp-slim[anthropic]=={{ version }}"]
+apps = ["fastmcp-slim[apps]=={{ version }}"]
+azure = ["fastmcp-slim[azure]=={{ version }}"]
+code-mode = ["fastmcp-slim[code-mode]=={{ version }}"]
+gemini = ["fastmcp-slim[gemini]=={{ version }}"]
+openai = ["fastmcp-slim[openai]=={{ version }}"]
+tasks = ["fastmcp-tasks=={{ version }}"]
+
+[tool.uv-dynamic-versioning]
+vcs = "git"
+style = "pep440"
+bump = true
+fallback-version = "0.0.0"
+
+[tool.uv.workspace]
+members = ["fastmcp_slim", "fastmcp_remote", "fastmcp_tasks"]
+
+[tool.uv]
+default-groups = ["dev"]
+exclude-newer = "1 week"
+# The cooldown above refuses anything published in the last week. Exempt the
+# first-party packages, whose fresh releases we install deliberately, and the
+# MCP SDK, where a new major is the only version satisfying our floor and so
+# has nothing older to fall back to.
+exclude-newer-package = { fastmcp = false, fastmcp-slim = false, fastmcp-remote = false, prefab-ui = false, mcp = false, mcp-types = false }
+
+[dependency-groups]
+dev = [
+    "dirty-equals>=0.9.0",
+    "fastmcp[anthropic,apps,azure,code-mode,gemini,openai,tasks]",
+    "fastapi>=0.115.12",
+    "fastmcp-remote",
+    "opentelemetry-sdk>=1.20.0",
+    "inline-snapshot[dirty-equals]>=0.27.2",
+    "ipython>=8.12.3",
+    "pdbpp>=0.11.7",
+    "psutil>=7.0.0",
+    "pyinstrument>=5.0.2",
+    "pyperclip>=1.9.0",
+    "pytest>=8.3.3",
+    "pytest-asyncio>=1.2.0",
+    "pytest-cov>=6.1.1",
+    "pytest-env>=1.1.5",
+    "pytest-flakefinder>=1.1.0",
+    "pytest-report>=0.2.1",
+    "pytest-retry>=1.7.0",
+    "pytest-timeout>=2.4.0",
+    "pytest-xdist>=3.6.1",
+    "ruff>=0.12.8",
+    "ty>=0.0.59",
+    "prek>=0.2.12",
+    "loq>=0.1.0a3",
+    "opentelemetry-exporter-otlp-proto-grpc>=1.39.0",
+    "pytest-examples>=0.0.18",
+]
+
+[tool.uv.sources]
+fastmcp = { workspace = true }
+fastmcp-slim = { workspace = true }
+fastmcp-remote = { workspace = true }
+fastmcp-tasks = { workspace = true }
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+filterwarnings = [
+    "ignore:Using in-memory token storage:UserWarning",
+    "error:coroutine .* was never awaited:RuntimeWarning",
+    "error:Exception ignored in.*coroutine:pytest.PytestUnraisableExceptionWarning",
+]
+timeout = 5
+env = [
+    "FASTMCP_TEST_MODE=1",
+    'D:FASTMCP_LOG_LEVEL=DEBUG',
+    'D:FASTMCP_ENABLE_RICH_TRACEBACKS=0',
+]
+markers = [
+    "integration: marks tests as integration tests (deselect with '-m \"not integration\"')",
+    "client_process: marks tests that spawn client processes via stdio transport. These can create issues when run in the same CI environment as other subprocess-based tests.",
+    "subprocess_heavy: marks tests that spawn a fresh Python interpreter which imports FastMCP. Each one costs a full interpreter's memory and startup, so they run serially alongside client_process tests rather than competing with parallel xdist workers.",
+    "conformance: marks MCP conformance tests (require Node.js/npx)",
+]
+pythonpath = ["fastmcp_slim", "fastmcp_remote", "fastmcp_tasks"]
+testpaths = ["tests"]
+python_files = ["test_*.py", "*_test.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = ["--inline-snapshot=disable"]
+
+[tool.ty.src]
+include = ["fastmcp_slim", "fastmcp_remote", "fastmcp_tasks", "tests", "examples"]
+exclude = [
+    "**/node_modules",
+    "**/__pycache__",
+    ".venv",
+    ".git",
+    "dist",
+    # Example subtrees excluded from the ty gate. Each either pins its own
+    # fastmcp (resolved against a different install) or requires a third-party
+    # dependency not installed in this tree.
+    "examples/testing_demo",             # own uv.lock, targets fastmcp v1 on purpose
+    "examples/atproto_mcp",              # needs atproto (+ its own package)
+    "examples/smart_home",              # needs phue
+    "examples/apps/qr_server",          # needs qrcode
+    "examples/providers/sqlite",        # needs aiosqlite
+    "examples/fastmcp_config_demo",     # needs pyautogui, Pillow
+    "examples/screenshot.py",           # needs pyautogui, Pillow
+    "examples/memory.py",               # needs asyncpg, numpy, pydantic_ai, pgvector
+    "examples/get_file.py",             # needs aiohttp
+]
+
+[tool.ty.environment]
+python-version = "3.10"
+
+[tool.ty.analysis]
+# prefab_ui is the apps SDK and is not installed here.
+replace-imports-with-any = ["prefab_ui.**"]
+
+[tool.ty.rules]
+division-by-zero = "warn"
+possibly-missing-attribute = "warn"
+possibly-missing-import = "warn"
+possibly-unresolved-reference = "warn"
+unsupported-dynamic-base = "warn"
+unsupported-operator = "warn"
+unused-ignore-comment = "warn"
+
+[tool.ty.terminal]
+error-on-warning = true
+
+[tool.ruff.lint]
+fixable = ["ALL"]
+ignore = [
+    "COM812",
+    "PERF203",
+    "PLR0913",
+    "SIM102",
+]
+extend-select = [
+    "B",
+    "C4",
+    "DTZ",
+    "ERA",
+    "FA",
+    "FLY",
+    "I",
+    "INP",
+    "ISC",
+    "LOG",
+    "PERF",
+    "PIE",
+    "PLE",
+    "RSE",
+    "RUF",
+    "SIM",
+    "SLOT",
+    "T20",
+    "TID",
+    "UP",
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["fastmcp", "fastmcp_remote"]
+
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = ["F401", "I001", "RUF013"]
+"fastmcp_slim/fastmcp/__init__.py" = ["E402"]
+"fastmcp_slim/fastmcp/cli/**.py" = ["T20"]
+"fastmcp_slim/fastmcp/client/oauth_callback.py" = ["T20"]
+"fastmcp_slim/fastmcp/contrib/**/example.py" = ["T20"]
+"!fastmcp_slim/fastmcp/**.py" = [
+    "B",
+    "C4",
+    "DTZ",
+    "ERA",
+    "FA",
+    "FLY",
+    "INP",
+    "ISC",
+    "LOG",
+    "PERF",
+    "PIE",
+    "PLE",
+    "RSE",
+    "RUF",
+    "SIM",
+    "SLOT",
+    "T20",
+    "TID",
+]
+
+[tool.codespell]
+ignore-words-list = "asend,shttp,te"
+
+--- JUSTFILE ---
+api_ref_package := "fastmcp-slim[anthropic,apps,azure,code-mode,full,gemini,openai,tasks] @ file://" + justfile_directory() + "/fastmcp_slim"
+
+# Build the project
+build:
+    uv sync
+
+# Run tests
+test: build
+    uv run --frozen pytest -xvs tests
+
+# Run ty type checker on all files
+typecheck:
+    uv run --frozen ty check
+
+# Serve documentation locally
+docs:
+    cd docs && npx --yes mint@latest dev
+
+# Check for broken links in documentation
+docs-broken-links:
+    cd docs && npx --yes mint@latest broken-links
+
+# Generate API reference documentation for all modules
+api-ref-all:
+    uvx --with-editable "{{api_ref_package}}" --refresh-package mdxify mdxify@latest --all --root-module fastmcp --nav-output docs/python-sdk-pages.json --exclude fastmcp.contrib
+# Generate API reference for specific modules (e.g., just api-ref prefect.flows prefect.tasks)
+api-ref *MODULES:
+    uvx --with-editable "{{api_ref_package}}" --refresh-package mdxify mdxify@latest {{MODULES}} --root-module fastmcp --nav-output docs/python-sdk-pages.json
+
+# Clean up API reference documentation
+api-ref-clean:
+    rm -rf docs/python-sdk
+
+copy-context:
+    uvx --with-editable fastmcp_slim --refresh-package copychat copychat@latest fastmcp_slim/fastmcp docs/ -x changelog.mdx -x python-sdk/ -v
+
+--- README ---
+<div align="center">
+
+<!-- omit in toc -->
+
+<picture>
+  <source width="550" media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PrefectHQ/fastmcp/main/docs/assets/brand/f-watercolor-waves-4-dark.png">
+  <source width="550" media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PrefectHQ/fastmcp/main/docs/assets/brand/f-watercolor-waves-4.png">
+  <img width="550" alt="FastMCP Logo" src="https://raw.githubusercontent.com/PrefectHQ/fastmcp/main/docs/assets/brand/f-watercolor-waves-2.png">
+</picture>
+
+# FastMCP 🚀
+
+<strong>Move fast and make things.</strong>
+
+*Made with 💙 by [Prefect](https://www.prefect.io/)*
+
+[![Docs](https://img.shields.io/badge/docs-gofastmcp.com-blue)](https://gofastmcp.com)
+[![Discord](https://img.shields.io/badge/community-discord-5865F2?logo=discord&logoColor=white)](https://discord.gg/uu8dJCgttd)
+[![PyPI - Version](https://img.shields.io/pypi/v/fastmcp.svg)](https://pypi.org/project/fastmcp)
+[![TypeScript](https://img.shields.io/npm/v/%40prefecthq%2Ffastmcp-ts?label=typescript&color=3178c6)](https://github.com/PrefectHQ/fastmcp-ts)
+[![Tests](https://github.com/PrefectHQ/fastmcp/actions/workflows/run-tests.yml/badge.svg)](https://github.com/PrefectHQ/fastmcp/actions/workflows/run-tests.yml)
+[![License](https://img.shields.io/github/license/PrefectHQ/fastmcp.svg)](https://github.com/PrefectHQ/fastmcp/blob/main/LICENSE)
+
+<a href="https://trendshift.io/repositories/21461" target="_blank"><img src="https://trendshift.io/api/badge/repositories/21461" alt="prefecthq%2Ffastmcp | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+</div>
+
+---
+
+The [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) connects LLMs to tools and data. FastMCP is a full MCP application framework for servers, clients, and interactive apps. A server starts with ordinary Python:
+
+```python
+from fastmcp import FastMCP
+
+mcp = FastMCP("Demo 🚀")
+
+@mcp.tool
+def add(a: int, b: int) -> int:
+    """Add two numbers"""
+    return a + b
+
+if __name__ == "__main__":
+    mcp.run()
+```
+
+## Why FastMCP
+
+Building an effective MCP application is harder than it looks. FastMCP handles all of it. Declare a tool with a Python function, and the schema, validation, and documentation are generated automatically. Connect to a server with a URL, and transport negotiation, authentication, and protocol lifecycle are managed for you. You focus on your logic, and the MCP part just works: **with FastMCP, best practices are built in.**
+
+**That's why FastMCP is the standard framework for working with MCP.** FastMCP 1.0 was incorporated into the official MCP Python SDK in 2024. Today, the actively maintained standalone project is downloaded a million times a day, and some version of FastMCP powers 70% of MCP servers across all languages.
+
+FastMCP has three pillars:
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%">
+<a href="https://gofastmcp.com/servers/server">
+<img src="https://raw.githubusercontent.com/PrefectHQ/fastmcp/main/docs/assets/images/servers-card.png" alt="Servers" />
+<br /><strong>Servers</strong>
+</a>
+<br />Expose tools, resources, and prompts to LLMs.
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://gofastmcp.com/apps/overview">
+<img src="https://raw.githubusercontent.com/PrefectHQ/fastmcp/main/docs/assets/images/apps-card.png" alt="Apps" />
+<br /><strong>Apps</strong>
+</a>
+<br />Give your tools interactive UIs rendered directly in the conversation.
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://gofastmcp.com/clients/client">
+<img src="https://raw.githubusercontent.com/PrefectHQ/fastmcp/main/docs/assets/images/clients-card.png" alt="Clients" />
+<br /><strong>Clients</strong>
+</a>
+<br />Connect to any MCP server — local or remote, programmatic or CLI.
+</td>
+</tr>
+</table>
+
+**[Servers](https://gofastmcp.com/servers/server)** wrap your Python functions into MCP-compliant tools, resources, and prompts. **[Clients](https://gofastmcp.com/clients/client)** connect to any server with full protocol support. And **[Apps](https://gofastmcp.com/apps/overview)** give your tools interactive UIs rendered directly in the conversation.
+
+**Building in TypeScript?** [FastMCP for TypeScript](https://github.com/PrefectHQ/fastmcp-ts) is the official counterpart, built and maintained by the same team. Same pillars, same ideas, `npm install @prefecthq/fastmcp-ts`.
+
+Ready to build? Start with the [installation guide](https://gofastmcp.com/getting-started/installation) or jump straight to the [quickstart](https://gofastmcp.com/getting-started/quickstart).
+
+## Scale MCP with Horizon
+
+FastMCP handles the MCP application layer. **[Prefect Horizon](https://www.prefect.io/horizon?utm_source=github&utm_medium=readme&utm_campaign=readme_horizon&utm_content=readme_body)** is the enterprise MCP gateway for scaling servers and tools across teams, with centralized governance over how they are deployed, discovered, secured, and used.
+
+FastMCP and Horizon are built by the same team at [Prefect](https://www.prefect.io/).
+
+Deploy FastMCP servers from GitHub with branch previews and instant rollback. Create a private registry of every MCP your company uses. Secure access with SSO and tool-level RBAC. Get audit logs, observability, and governance across your MCP stack. Remix approved tools into purpose-built endpoints for teams and agents.
+
+Start with FastMCP. [Scale with Horizon →](https://www.prefect.io/horizon?utm_source=github&utm_medium=readme&utm_campaign=readme_horizon&utm_content=readme_cta)
+
+## Installation
+
+We recommend adding FastMCP to your project with [uv](https://docs.astral.sh/uv/):
+
+```bash
+uv add fastmcp
+```
+
+For full installation instructions, including verification and upgrading, see the [**Installation Guide**](https://gofastmcp.com/getting-started/installation).
+
+**Upgrading?** We have guides for:
+- [Upgrading from FastMCP 3](https://gofastmcp.com/getting-started/upgrading/from-fastmcp-3)
+- [Upgrading from FastMCP 2](https://gofastmcp.com/getting-started/upgrading/from-fastmcp-2)
+- [Upgrading from MCP SDK v1](https://gofastmcp.com/getting-started/upgrading/from-mcp-sdk-v1) or [v2](https://gofastmcp.com/getting-started/upgrading/from-mcp-sdk-v2)
+- [Upgrading from the low-level SDK v1](https://gofastmcp.com/getting-started/upgrading/from-low-level-sdk-v1) or [v2](https://gofastmcp.com/getting-started/upgrading/from-low-level-sdk-v2)
+
+## 📚 Documentation
+
+FastMCP's complete documentation is available at **[gofastmcp.com](https://gofastmcp.com)**, including detailed guides, API references, and advanced patterns.
+
+Documentation is also available in [llms.txt format](https://llmstxt.org/), which is a simple markdown standard that LLMs can consume easily:
+
+- [`llms.txt`](https://gofastmcp.com/llms.txt) is essentially a sitemap, listing all the pages in the documentation.
+- [`llms-full.txt`](https://gofastmcp.com/llms-full.txt) contains the entire documentation. Note this may exceed the context window of your LLM.
+
+**Community:** Join our [Discord server](https://discord.gg/uu8dJCgttd) to connect with other FastMCP developers and share what you're building.
+
+## Contributing
+
+We welcome contributions! See the [Contributing Guide](https://gofastmcp.com/development/contributing) for setup instructions, testing requirements, and PR guidelines.
+
+exec
+/bin/zsh -lc "find . -maxdepth 3 -type f \\( -name 'AGENTS.md' -o -name 'CLAUDE.md' -o -name '.pre-commit-config.yaml' -o -name 'ruff.toml' -o -name 'pyproject.toml' \\) -print; printf '\\n--- workspace packages ---\\n'; find fastmcp_slim fastmcp_remote fastmcp_tasks -maxdepth 3 -type d 2>/dev/null | sort | sed -n '1,180p'; printf '\\n--- test layout ---\\n'; find tests -maxdepth 2 -type d | sort; printf '\\n--- package configs ---\\n'; for f in fastmcp_slim/pyproject.toml fastmcp_remote/pyproject.toml fastmcp_tasks/pyproject.toml; do [ -f \""'$f" ] && { printf '"'\\n[%s]\\n' \""'$f"; sed -n '"'1,180p' \""'$f"; }; done; printf '"'\\n--- tooling files ---\\n'; rg --files -g '.pre-commit-config.yaml' -g '.pre-commit-config.yml' -g 'prek.toml' -g '.ruff.toml' -g 'ruff.toml' -g 'mypy.ini' -g 'pyrightconfig.json' -g '.cursorrules' -g 'copilot-instructions.md' -g 'AGENTS.md' -g 'CLAUDE.md'" in /Users/nolimitmide/Desktop/Blogger/post1/generated_contexts/clean-v2/fm-4829--generator-source
+ succeeded in 1ms:
+.pre-commit-config.yaml
+
+exec
+/bin/zsh -lc "sed -n '1,220p' .pre-commit-config.yaml; printf '\\n--- root metadata tail ---\\n'; sed -n '220,520p' pyproject.toml; printf '\\n--- test orchestration ---\\n'; sed -n '1,260p' tests/conftest.py; printf '\\n--- integration conftest ---\\n'; sed -n '1,220p' tests/integration_tests/conftest.py; printf '\\n--- source landmarks ---\\n'; find fastmcp_slim/fastmcp -maxdepth 2 -type f -name '*.py' | sort | sed -n '1,180p'; printf '\\n--- docs config ---\\n'; find docs -maxdepth 2 -type f \\( -name 'mint.json' -o -name 'docs.json' \\) -print -exec sed -n '1,160p' {} \\;" in /Users/nolimitmide/Desktop/Blogger/post1/generated_contexts/clean-v2/fm-4829--generator-source
+ succeeded in 0ms:
+fail_fast: false
+
+repos:
+  - repo: https://github.com/abravalheri/validate-pyproject
+    rev: v0.24.1
+    hooks:
+      - id: validate-pyproject
+
+  - repo: https://github.com/rbubley/mirrors-prettier
+    rev: v3.8.4
+    hooks:
+      - id: prettier
+        types_or: [yaml, json5]
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    # Ruff version.
+    rev: v0.14.10
+    hooks:
+      # Run the linter.
+      - id: ruff-check
+        args: [--fix, --exit-non-zero-on-fix]
+      # Run the formatter.
+      - id: ruff-format
+
+  - repo: local
+    hooks:
+      - id: ty
+        name: ty check
+        entry: uv run --isolated ty check
+        language: system
+        types: [python]
+        files: ^fastmcp_slim/|^tests/|^examples/
+        pass_filenames: false
+        require_serial: true
+
+      - id: loq
+        name: loq (file size limits)
+        entry: bash -c 'uv run loq || printf "\nloq violations not enforced... yet!\n"'
+        language: system
+        pass_filenames: false
+        verbose: true
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: no-commit-to-branch
+        name: prevent commits to main
+        args: [--branch, main]
+
+  - repo: https://github.com/codespell-project/codespell
+    rev: v2.4.1
+    hooks:
+      - id: codespell # See pyproject.toml for args
+        additional_dependencies:
+          - tomli
+
+--- root metadata tail ---
+"__init__.py" = ["F401", "I001", "RUF013"]
+"fastmcp_slim/fastmcp/__init__.py" = ["E402"]
+"fastmcp_slim/fastmcp/cli/**.py" = ["T20"]
+"fastmcp_slim/fastmcp/client/oauth_callback.py" = ["T20"]
+"fastmcp_slim/fastmcp/contrib/**/example.py" = ["T20"]
+"!fastmcp_slim/fastmcp/**.py" = [
+    "B",
+    "C4",
+    "DTZ",
+    "ERA",
+    "FA",
+    "FLY",
+    "INP",
+    "ISC",
+    "LOG",
+    "PERF",
+    "PIE",
+    "PLE",
+    "RSE",
+    "RUF",
+    "SIM",
+    "SLOT",
+    "T20",
+    "TID",
+]
+
+[tool.codespell]
+ignore-words-list = "asend,shttp,te"
+
+--- test orchestration ---
+import asyncio
+import logging
+import secrets
+import socket
+import sys
+from collections.abc import Callable, Generator
+from pathlib import Path
+from typing import Any
+
+import pytest
+from mcp_types import SERVER_INFO_META_KEY
+from opentelemetry import trace
+from opentelemetry.sdk.trace import TracerProvider
+from opentelemetry.sdk.trace.export import SimpleSpanProcessor
+from opentelemetry.sdk.trace.export.in_memory_span_exporter import InMemorySpanExporter
+
+from fastmcp.server.auth.providers.jwt import RSAKeyPair
+from fastmcp.utilities.tests import temporary_settings
+from tests.utilities.httpx2_mock import httpx_mock as httpx_mock
+
+# Use SelectorEventLoop on Windows to avoid ProactorEventLoop crashes
+# See: https://github.com/python/cpython/issues/116773
+if sys.platform == "win32":
+    asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
+
+
+def user_meta(meta: dict[str, Any] | None) -> dict[str, Any] | None:
+    """Strip the SDK's `serverInfo` stamp from a result's `_meta`.
+
+    Every 2026-era result carries `io.modelcontextprotocol/serverInfo` (spec
+    #3002), stamped by the SDK runner rather than by the component that
+    produced the result. Tests asserting on the meta a tool or resource set
+    itself use this to ignore the stamp, and get `None` back when the stamp was
+    the only entry.
+    """
+    if meta is None:
+        return None
+    remaining = {k: v for k, v in meta.items() if k != SERVER_INFO_META_KEY}
+    return remaining or None
+
+
+def make_server_request_context(
+    *,
+    method: str = "tools/list",
+    params: dict[str, Any] | None = None,
+) -> Any:
+    """Build a minimal SDK ServerRequestContext for direct handler unit tests.
+
+    The v2 SDK hands handlers a ``ServerRequestContext`` argument. Tests that
+    invoke FastMCP's ``_on_*`` handlers directly (without a live session) use
+    this to construct a stand-in context that ``bind_request_context`` accepts.
+    """
+    from unittest.mock import MagicMock
+
+    from mcp.server.context import ServerRequestContext
+
+    return ServerRequestContext(
+        session=MagicMock(),
+        lifespan_context={},
+        protocol_version="2025-06-18",
+        method=method,
+        params=params,
+        request_id=0,
+        meta=None,
+        request=None,
+    )
+
+
+def pytest_collection_modifyitems(items):
+    """Automatically mark tests in integration_tests folder with 'integration' marker."""
+    for item in items:
+        # Check if the test is in the integration_tests folder
+        if "integration_tests" in str(item.fspath):
+            item.add_marker(pytest.mark.integration)
+
+
+@pytest.fixture(autouse=True)
+def import_rich_rule():
+    # What a hack
+    import rich.rule  # noqa: F401
+
+    yield
+
+
+@pytest.fixture(autouse=True)
+def enable_fastmcp_logger_propagation(caplog):
+    """Enable propagation on FastMCP root logger so caplog captures FastMCP log messages.
+
+    FastMCP loggers have propagate=False by default, which prevents messages from
+    reaching pytest's caplog handler (attached to root logger). This fixture
+    temporarily enables propagation on the FastMCP root logger so FastMCP logs
+    are captured in tests.
+    """
+    root_logger = logging.getLogger("fastmcp")
+    original_propagate = root_logger.propagate
+    root_logger.propagate = True
+
+    yield
+
+    root_logger.propagate = original_propagate
+
+
+@pytest.fixture(scope="session")
+def _settings_home_root(tmp_path_factory: pytest.TempPathFactory) -> Path:
+    """Session-scoped (i.e. per xdist-worker) base directory for isolated
+    settings.home directories.
+
+    Created once via ``tmp_path_factory`` so ``isolate_settings_home`` can
+    carve out a per-test subdirectory with a plain, cheap ``mkdir`` instead
+    of requesting a fresh ``tmp_path`` (which every test would otherwise pay
+    for, autouse) on every single test.
+    """
+    return tmp_path_factory.mktemp("fastmcp-test-home")
+
+
+@pytest.fixture(autouse=True)
+def isolate_settings_home(_settings_home_root: Path):
+    """Ensure each test uses an isolated settings.home directory.
+
+    This prevents file locking issues when multiple tests share the same
+    storage directory in settings.home / "oauth-proxy". That collision is
+    not hypothetical: most oauth-proxy tests construct their proxy with the
+    same hardcoded jwt_signing_key ("test-secret"), and the storage
+    directory's name is a fingerprint derived from that key -- so any two
+    tests reusing it resolve to the *same* subdirectory. Reusing a single
+    settings.home across the whole session/worker would let one test's
+    persisted client/token state leak into the next, even though the tests
+    run sequentially within a worker. A fresh subdirectory per test avoids
+    that leakage while a session-scoped root avoids paying tmp_path's
+    per-test overhead (numbering, test-id sanitization, retention-policy
+    bookkeeping) for the ~99% of tests that never touch this directory.
+
+    Docket settings moved to the fastmcp-tasks package, so they are no longer
+    overridden here.
+    """
+    test_home = _settings_home_root / secrets.token_hex(8)
+    test_home.mkdir()
+
+    with temporary_settings(
+        home=test_home,
+        client_disconnect_timeout=1,
+    ):
+        yield
+
+
+def get_fn_name(fn: Callable[..., Any]) -> str:
+    return fn.__name__  # ty: ignore[unresolved-attribute]
+
+
+@pytest.fixture(scope="session")
+def rsa_key_pair() -> RSAKeyPair:
+    """A shared RSA key pair for tests that just need *some* valid key material.
+
+    RSA key generation costs tens of milliseconds; hundreds of auth tests
+    generating a fresh key per test adds up to real wall time for no benefit,
+    since almost none of them care that the key is unique. Tests that must
+    prove verification fails against a *different* key should use
+    ``rsa_key_pair_2`` instead of calling ``RSAKeyPair.generate()`` directly.
+    Tests that specifically exercise key generation or rotation should still
+    call ``RSAKeyPair.generate()`` themselves.
+    """
+    return RSAKeyPair.generate()
+
+
+@pytest.fixture(scope="session")
+def rsa_key_pair_2() -> RSAKeyPair:
+    """A second shared RSA key pair, distinct from ``rsa_key_pair``.
+
+    For tests that sign a token with the "wrong" key to prove verification
+    against ``rsa_key_pair`` fails.
+    """
+    return RSAKeyPair.generate()
+
+
+@pytest.fixture
+def worker_id(request):
+    """Get the xdist worker ID, or 'master' if not using xdist."""
+    return getattr(request.config, "workerinput", {}).get("workerid", "master")
+
+
+@pytest.fixture
+def free_port():
+    """Get a free port for the test to use."""
+    with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+        s.bind(("127.0.0.1", 0))
+        s.listen(1)
+        port = s.getsockname()[1]
+    return port
+
+
+@pytest.fixture
+def free_port_factory(worker_id):
+    """Factory to get free ports that tracks used ports per test session."""
+    used_ports = set()
+
+    def get_port():
+        while True:
+            with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+                s.bind(("127.0.0.1", 0))
+                s.listen(1)
+                port = s.getsockname()[1]
+                if port not in used_ports:
+                    used_ports.add(port)
+                    return port
+
+    return get_port
+
+
+@pytest.fixture(scope="session")
+def otel_trace_provider() -> Generator[
+    tuple[TracerProvider, InMemorySpanExporter], None, None
+]:
+    """Configure OTEL SDK with in-memory span exporter for testing.
+
+    Session-scoped because TracerProvider can only be set once per process.
+    """
+    exporter = InMemorySpanExporter()
+    provider = TracerProvider()
+    provider.add_span_processor(SimpleSpanProcessor(exporter))
+    trace.set_tracer_provider(provider)
+    yield provider, exporter
+
+
+@pytest.fixture
+def trace_exporter(
+    otel_trace_provider: tuple[TracerProvider, InMemorySpanExporter],
+) -> Generator[InMemorySpanExporter, None, None]:
+    """Get the span exporter and clear it between tests."""
+    _, exporter = otel_trace_provider
+    exporter.clear()
+    yield exporter
+    exporter.clear()
+
+
+@pytest.fixture
+def fastmcp_server():
+    """Fixture that creates a FastMCP server with tools, resources, and prompts."""
+    import asyncio
+    import json
+
+    from fastmcp import FastMCP
+
+    server = FastMCP("TestServer")
+
+    # Add a tool
+    @server.tool
+    def greet(name: str) -> str:
+        """Greet someone by name."""
+        return f"Hello, {name}!"
+
+    # Add a second tool
+    @server.tool
+    def add(a: int, b: int) -> int:
+        """Add two numbers together."""
+        return a + b
+
+    @server.tool
+    async def sleep(seconds: float) -> str:
+        """Sleep for a given number of seconds."""
+        await asyncio.sleep(seconds)
+
+--- integration conftest ---
+import os
+
+import pytest
+
+
+def _is_rate_limit_error(excinfo, report=None) -> bool:
+    """Check if an exception indicates a rate limit error from GitHub API.
+
+    Args:
+        excinfo: The exception info from pytest
+        report: Optional test report for additional context (captured output, longrepr)
+    """
+    if excinfo is None:
+        return False
+
+    exc = excinfo.value
+    exc_type = excinfo.typename
+    exc_str = str(exc).lower()
+
+    # BrokenResourceError typically indicates connection closed due to rate limit
+    if exc_type == "BrokenResourceError":
+        return True
+
+    # httpx2.HTTPStatusError with 429 status
+    if exc_type == "HTTPStatusError":
+        try:
+            if hasattr(exc, "response") and exc.response.status_code == 429:
+                return True
+        except Exception:
+            pass
+
+    # Check for rate limit indicators in exception message
+    if "429" in exc_str or "rate limit" in exc_str or "too many requests" in exc_str:
+        return True
+
+    # Timeout exceptions may indicate rate limiting when the 429 causes asyncio
+    # shutdown issues. Check if it's a timeout and look for 429 in the captured output.
+    if "timeout" in exc_type.lower() or "timeout" in exc_str:
+        # Check captured output for 429 indicators
+        if report is not None:
+            longrepr_str = str(report.longrepr).lower() if report.longrepr else ""
+            if "429" in longrepr_str or "too many requests" in longrepr_str:
+                return True
+
+            # Check captured stdout/stderr
+            for section_name, content in getattr(report, "sections", []):
+                if "429" in content or "too many requests" in content.lower():
+                    return True
+
+    return False
+
+
+@pytest.hookimpl(hookwrapper=True)
+def pytest_runtest_makereport(item, call):
+    """Convert rate limit failures to skips for GitHub integration tests."""
+    outcome = yield
+    report = outcome.get_result()
+
+    # Only process actual failures during the call or teardown phase, not xfails
+    if (
+        report.when in ("call", "teardown")
+        and report.failed
+        and not hasattr(report, "wasxfail")
+        and item.module.__name__ == "tests.integration_tests.test_github_mcp_remote"
+        and _is_rate_limit_error(call.excinfo, report)
+    ):
+        report.outcome = "skipped"
+        report.longrepr = (
+            os.path.abspath(__file__),
+            None,
+            "Skipped: Skipping due to GitHub API rate limit (429)",
+        )
+
+--- source landmarks ---
+fastmcp_slim/fastmcp/__init__.py
+fastmcp_slim/fastmcp/_compat.py
+fastmcp_slim/fastmcp/_install_hints.py
+fastmcp_slim/fastmcp/_warnings.py
+fastmcp_slim/fastmcp/apps/__init__.py
+fastmcp_slim/fastmcp/apps/app.py
+fastmcp_slim/fastmcp/apps/approval.py
+fastmcp_slim/fastmcp/apps/choice.py
+fastmcp_slim/fastmcp/apps/config.py
+fastmcp_slim/fastmcp/apps/file_upload.py
+fastmcp_slim/fastmcp/apps/form.py
+fastmcp_slim/fastmcp/apps/generative.py
+fastmcp_slim/fastmcp/cli/__init__.py
+fastmcp_slim/fastmcp/cli/__main__.py
+fastmcp_slim/fastmcp/cli/apps_dev.py
+fastmcp_slim/fastmcp/cli/auth.py
+fastmcp_slim/fastmcp/cli/cimd.py
+fastmcp_slim/fastmcp/cli/cli.py
+fastmcp_slim/fastmcp/cli/client.py
+fastmcp_slim/fastmcp/cli/discovery.py
+fastmcp_slim/fastmcp/cli/generate.py
+fastmcp_slim/fastmcp/cli/run.py
+fastmcp_slim/fastmcp/client/__init__.py
+fastmcp_slim/fastmcp/client/_sdk_context_shim.py
+fastmcp_slim/fastmcp/client/caching.py
+fastmcp_slim/fastmcp/client/client.py
+fastmcp_slim/fastmcp/client/dependencies.py
+fastmcp_slim/fastmcp/client/elicitation.py
+fastmcp_slim/fastmcp/client/extension_hooks.py
+fastmcp_slim/fastmcp/client/logging.py
+fastmcp_slim/fastmcp/client/messages.py
+fastmcp_slim/fastmcp/client/oauth_callback.py
+fastmcp_slim/fastmcp/client/progress.py
+fastmcp_slim/fastmcp/client/roots.py
+fastmcp_slim/fastmcp/client/telemetry.py
+fastmcp_slim/fastmcp/decorators.py
+fastmcp_slim/fastmcp/dependencies.py
+fastmcp_slim/fastmcp/exceptions.py
+fastmcp_slim/fastmcp/experimental/__init__.py
+fastmcp_slim/fastmcp/mcp_config.py
+fastmcp_slim/fastmcp/prompts/__init__.py
+fastmcp_slim/fastmcp/prompts/base.py
+fastmcp_slim/fastmcp/prompts/function_prompt.py
+fastmcp_slim/fastmcp/resources/__init__.py
+fastmcp_slim/fastmcp/resources/base.py
+fastmcp_slim/fastmcp/resources/function_resource.py
+fastmcp_slim/fastmcp/resources/security.py
+fastmcp_slim/fastmcp/resources/template.py
+fastmcp_slim/fastmcp/resources/types.py
+fastmcp_slim/fastmcp/server/__init__.py
+fastmcp_slim/fastmcp/server/caching.py
+fastmcp_slim/fastmcp/server/completions.py
+fastmcp_slim/fastmcp/server/context.py
+fastmcp_slim/fastmcp/server/dependencies.py
+fastmcp_slim/fastmcp/server/elicitation.py
+fastmcp_slim/fastmcp/server/event_store.py
+fastmcp_slim/fastmcp/server/extensions.py
+fastmcp_slim/fastmcp/server/http.py
+fastmcp_slim/fastmcp/server/lifespan.py
+fastmcp_slim/fastmcp/server/low_level.py
+fastmcp_slim/fastmcp/server/server.py
+fastmcp_slim/fastmcp/server/session_scoped_event_store.py
+fastmcp_slim/fastmcp/server/sessions.py
+fastmcp_slim/fastmcp/server/telemetry.py
+fastmcp_slim/fastmcp/settings.py
+fastmcp_slim/fastmcp/telemetry.py
+fastmcp_slim/fastmcp/tools/__init__.py
+fastmcp_slim/fastmcp/tools/base.py
+fastmcp_slim/fastmcp/tools/function_parsing.py
+fastmcp_slim/fastmcp/tools/function_tool.py
+fastmcp_slim/fastmcp/tools/tool_transform.py
+fastmcp_slim/fastmcp/types.py
+fastmcp_slim/fastmcp/utilities/__init__.py
+fastmcp_slim/fastmcp/utilities/asgi_transport.py
+fastmcp_slim/fastmcp/utilities/async_utils.py
+fastmcp_slim/fastmcp/utilities/auth.py
+fastmcp_slim/fastmcp/utilities/authorization.py
+fastmcp_slim/fastmcp/utilities/cli.py
+fastmcp_slim/fastmcp/utilities/components.py
+fastmcp_slim/fastmcp/utilities/docstring_parsing.py
+fastmcp_slim/fastmcp/utilities/exceptions.py
+fastmcp_slim/fastmcp/utilities/http.py
+fastmcp_slim/fastmcp/utilities/inspect.py
+fastmcp_slim/fastmcp/utilities/json_schema.py
+fastmcp_slim/fastmcp/utilities/json_schema_type.py
+fastmcp_slim/fastmcp/utilities/lifespan.py
+fastmcp_slim/fastmcp/utilities/logging.py
+fastmcp_slim/fastmcp/utilities/mime.py
+fastmcp_slim/fastmcp/utilities/pagination.py
+fastmcp_slim/fastmcp/utilities/prefab.py
+fastmcp_slim/fastmcp/utilities/skills.py
+fastmcp_slim/fastmcp/utilities/tasks.py
+fastmcp_slim/fastmcp/utilities/tests.py
+fastmcp_slim/fastmcp/utilities/timeout.py
+fastmcp_slim/fastmcp/utilities/token_cache.py
+fastmcp_slim/fastmcp/utilities/types.py
+fastmcp_slim/fastmcp/utilities/ui.py
+fastmcp_slim/fastmcp/utilities/version_check.py
+fastmcp_slim/fastmcp/utilities/versions.py
+
+--- docs config ---
+docs/docs.json
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "appearance": {
+    "default": "system",
+    "strict": false
+  },
+  "background": {
+    "color": {
+      "dark": "#222831",
+      "light": "#EEEEEE"
+    },
+    "decoration": "gradient"
+  },
+  "banner": {
+    "color": {
+      "dark": "#475569",
+      "light": "#1e3a5f"
+    },
+    "content": "FastMCP 4 is in beta — build stateful applications on sessionless MCP. [See what's new](/getting-started/whats-new)."
+  },
+  "colors": {
+    "dark": "#f72585",
+    "light": "#4cc9f0",
+    "primary": "#2d00f7"
+  },
+  "contextual": {
+    "options": ["copy", "view"]
+  },
+  "description": "The fast, Pythonic way to build MCP servers and clients.",
+  "errors": {
+    "404": {
+      "description": "You’ve wandered outside the context.",
+      "redirect": false,
+      "title": "Don't panic."
+    }
+  },
+  "favicon": {
+    "dark": "/assets/brand/favicon-dark.svg",
+    "light": "/assets/brand/favicon-light.svg"
+  },
+  "footer": {
+    "socials": {
+      "discord": "https://discord.gg/uu8dJCgttd",
+      "github": "https://github.com/PrefectHQ/fastmcp",
+      "website": "https://www.prefect.io",
+      "x": "https://x.com/fastmcp"
+    }
+  },
+  "integrations": {
+    "ga4": {
+      "measurementId": "G-64R5W1TJXG"
+    }
+  },
+  "interaction": {
+    "drilldown": false
+  },
+  "logo": {
+    "dark": "/assets/brand/wordmark-white.png",
+    "light": "/assets/brand/wordmark.png"
+  },
+  "name": "FastMCP",
+  "navbar": {
+    "links": [
+      {
+        "href": "https://discord.gg/uu8dJCgttd",
+        "icon": "discord",
+        "label": ""
+      },
+      {
+        "href": "https://www.prefect.io/horizon?utm_source=gofastmcp&utm_medium=docs&utm_campaign=docs_horizon&utm_content=header",
+        "icon": "cloud",
+        "label": "Prefect Horizon"
+      }
+    ],
+    "primary": {
+      "href": "https://github.com/PrefectHQ/fastmcp",
+      "type": "github"
+    }
+  },
+  "navigation": {
+    "versions": [
+      {
+        "dropdowns": [
+          {
+            "dropdown": "Documentation",
+            "groups": [
+              {
+                "group": "Get Started",
+                "pages": [
+                  "getting-started/welcome",
+                  "getting-started/installation",
+                  "getting-started/quickstart",
+                  "getting-started/whats-new"
+                ]
+              },
+              {
+                "group": "Servers",
+                "pages": [
+                  "servers/server",
+                  {
+                    "collapsed": true,
+                    "group": "Core Components",
+                    "icon": "toolbox",
+                    "pages": [
+                      "servers/tools",
+                      "servers/resources",
+                      "servers/prompts",
+                      "servers/context"
+                    ]
+                  },
+                  {
+                    "collapsed": true,
+                    "group": "Working with Tools",
+                    "icon": "wand-magic-sparkles",
+                    "pages": [
+                      "servers/transforms/transforms",
+                      "servers/transforms/tool-transformation",
+                      "servers/transforms/code-mode",
+                      "servers/transforms/tool-search",
+                      "servers/transforms/namespace",
+                      "servers/visibility",
+                      "servers/transforms/resources-as-tools",
+                      "servers/transforms/prompts-as-tools",
+                      "servers/tool-fingerprinting"
+                    ]
+                  },
+                  {
+                    "collapsed": true,
+                    "group": "MCP Providers",
+                    "icon": "layer-group",
+                    "pages": [
+                      "servers/providers/overview",
+                      "servers/providers/local",
+                      "servers/providers/filesystem",
+                      "servers/providers/proxy",
+                      "servers/providers/skills",
+                      "servers/composition",
+                      "servers/providers/custom"
+                    ]
+                  },
+                  {
+                    "collapsed": true,
+                    "group": "Interactivity",
+                    "icon": "comments",
+                    "pages": [
+                      "servers/elicitation",
+                      "servers/sampling",
+                      "servers/completions",
+                      "servers/progress",
+                      "servers/logging",
+                      "servers/pagination",
+                      "servers/icons"
+                    ]
+                  },
+                  {
+                    "collapsed": true,
+                    "group": "Extensibility",
+                    "icon": "puzzle-piece",
+                    "pages": [
+                      "servers/middleware",
+
+codex
+# Repository Guidelines
+
+## Repository Navigation
+
+- `fastmcp_slim/fastmcp/` is the primary `fastmcp` implementation. Its major surfaces are `server/`, `client/`, `tools/`, `resources/`, `prompts/`, `apps/`, and `utilities/`.
+- The root package is a metadata distribution that forwards dependencies to workspace members; do not add primary implementation code there.
+- `fastmcp_remote/fastmcp_remote/` provides the `fastmcp-remote` stdio bridge; `fastmcp_tasks/fastmcp_tasks/` implements the optional background-tasks extension.
+- Mirror production areas in `tests/`: e.g. server changes belong in `tests/server/`, client changes in `tests/client/`, and task changes in `tests/tasks/`. `tests/integration_tests/` is separately marked as integration coverage.
+- `docs/` is the Mintlify documentation source. `docs/v3/` is versioned documentation; update it only when the change intentionally affects v3 content.
+
+## Targeted Testing
+
+- Set up the workspace with `just build` (`uv sync`).
+- Run a focused test with `uv run --frozen pytest tests/server/test_example.py -xvs`; pytest automatically includes all workspace source roots.
+- Run non-integration coverage with `uv run --frozen pytest -m "not integration" -xvs tests`.
+- Use `just test` for the full suite. Tests have a default five-second timeout.
+- Run protocol conformance tests with `uv run --frozen pytest -m conformance tests/conformance`; these require Node.js and `npx`.
+- Validate typing with `just typecheck`.
+
+## Implementation Constraints
+
+- Support Python 3.10+ and preserve type annotations; `ty` checks `fastmcp_slim`, `fastmcp_remote`, `fastmcp_tasks`, `tests`, and examples.
+- Keep imports and formatting compatible with Ruff. The stricter Ruff rules apply to `fastmcp_slim/fastmcp/**`; non-core Python files intentionally have many of those rules disabled.
+- Tests run with `FASTMCP_TEST_MODE=1`, isolated settings homes, and automatic async mode. Avoid assumptions about persistent local settings or shared state.
+- Do not introduce legacy `httpx` usage: the project uses `httpx2` at the MCP boundary and for FastMCP-owned HTTP.
+tokens used
+28,495

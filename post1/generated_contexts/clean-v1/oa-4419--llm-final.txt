@@ -1,0 +1,27 @@
+# Repository Guidelines
+
+## Repository Navigation
+
+- `src/agents/` is the SDK package. Root modules define the public API; `run.py` and `run_internal/` implement run orchestration.
+- Keep provider adapters in `models/`; protocol integrations in `mcp/`; persistence in `memory/`; tracing in `tracing/`; Realtime and voice implementations in `realtime/` and `voice/`.
+- Place Sandbox code under `sandbox/` and optional or experimental features under `extensions/`.
+- Tests mirror these boundaries in `tests/`. `integration_tests/` validates built distributions and live/external integrations; it is separate from the unit suite.
+- Read the matching `.agents/references/` document before changing runner lifecycle, schemas, sessions, tool identity/execution, provider boundaries, tracing, Realtime, voice, or Sandbox behavior.
+
+## Targeted Testing
+
+- Set up dependencies with `make sync`.
+- Run a focused test with `uv run pytest tests/path/to/test_file.py`.
+- Run the ordinary suite with `make tests`; it runs xdist-safe tests first, then `serial` tests exclusively.
+- Use `make tests-review` only for iterative checks that do not affect `review_optional` coverage. Run the owning test file or directory without marker filtering to restore relevant cases.
+- Use `make typecheck` for both mypy and Pyright, and `make lint` / `make format-check` for static checks. `make coverage` enforces 85% coverage.
+- Use `make snapshots-fix` or `make snapshots-create` only when intentionally updating inline snapshots. Run packaged or live integration targets only for affected package, provider, Realtime, voice, hosted, security, or extra-dependency boundaries.
+
+## Implementation Constraints
+
+- Support Python 3.10+; runtime code is checked with strict mypy and Pyright configuration.
+- Ruff enforces a 100-character line length, import ordering, async safety, logging interpolation, and other lint rules. Keep exceptions to the documented per-file policy.
+- Preserve streaming/non-streaming parity, cancellation cleanup, session persistence, and serialized `RunState` semantics when changing run behavior.
+- Use canonical tool-identity helpers in `_tool_identity.py`; do not conflate public names, dispatch names, approval keys, trace labels, and call IDs.
+- Keep function signatures, generated schemas, invocation reconstruction, and provider conversion aligned. Preserve explicit strict-schema choices.
+- Prefer `agents.testing.ScriptedModel` and the corresponding Realtime, Voice, and Sandbox scripted utilities for deterministic tests. Mark tests `serial` only when exclusive process-wide execution is genuinely required.
